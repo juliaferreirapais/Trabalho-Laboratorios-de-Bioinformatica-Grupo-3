@@ -1,202 +1,196 @@
 import os
+import re
+import time
 from Bio import Entrez, AlignIO
 from blast import get_top_hits
 
 
 def mostrar_resultados(registo_blast):
-    """
-    Processa e exibe no ecrã um resumo estatístico dos melhores hits de um registo BLAST.
-
-    Calcula a percentagem de identidade e de cobertura da query para cada hit,
-    imprimindo o Accession, descrição, E-value e as métricas calculadas.
-    """
-
-    # Extrair o objeto se for passado um dicionário
+    """Resumo estatístico dos melhores hits: accession, E-value, identidade, cobertura."""
     if isinstance(registo_blast, dict):
-        if not registo_blast:
-            print("Objeto vazio.")
-            return
-        registo_blast = list(registo_blast.values())[0]
-
-    # Verifica se temos resultados válidos
+        registo_blast = list(registo_blast.values())[0] if registo_blast else None
     if not registo_blast:
         print("Objeto vazio ou inválido.")
         return
 
     meus_hits = get_top_hits(registo_blast, top_n=5)
-
-    # Tamanho da query e nome seguro
-    tamanho_total_query = registo_blast.query_letters
-    nome_query = getattr(registo_blast, 'query', 'Query Desconhecida')
+    tamanho_query = registo_blast.query_length
+    nome_query = getattr(registo_blast, "query", "Query Desconhecida")
 
     print(f"--- ANÁLISE PARA: {nome_query} ---")
-
     for hit in meus_hits:
-        hsp = hit['hsps'][0]
-
-        len_alinhamento = hsp.get('aln_span', hsp.get('align_length'))
-        num_identidades = hsp['identities']
-
-        identidade_pc = (num_identidades / len_alinhamento) * 100
-
-        if tamanho_total_query > 0:
-            cobertura_pc = ((abs(hsp["query_end"] - hsp["query_start"]) + 1)/ tamanho_total_query) * 100
-        else:
-            cobertura_pc = 0
-
-        if cobertura_pc > 100:
-            cobertura_pc = 100.0
+        hsp = hit["hsps"][0]
+        ident_pc = (hsp["identities"] / hsp["align_length"]) * 100 if hsp["align_length"] else 0
+        cobertura_pc = (
+            100 * (abs(hsp["query_end"] - hsp["query_start"]) + 1) / tamanho_query
+            if tamanho_query else 0
+        )
+        cobertura_pc = min(cobertura_pc, 100.0)
 
         print(f"HIT: {hit['accession']}")
-        descricao = hit.get('description', hit.get('definition', 'Sem descrição'))
-        print(f"Descrição: {descricao[:80]}...")
+        print(f"Descrição: {hit.get('definition', 'Sem descrição')[:80]}")
         print(f"  > E-value:    {hsp['e_value']:.2e}")
-        print(f"  > Identidade: {identidade_pc:.2f}%")
+        print(f"  > Identidade: {ident_pc:.2f}%")
         print(f"  > Cobertura:  {cobertura_pc:.2f}%")
         print("-" * 40)
 
 
-def guardar_para_mega(resultado_blast, email, database, nome_do_ficheiro, quantidade, ficheiro_original):
+def guardar_para_mega(resultado_blast, email, database,
+                      nome_do_ficheiro, quantidade, ficheiro_original):
     """
-    Extrai variantes genéticas a partir dos resultados do BLAST e guarda num ficheiro FASTA
-    para alinhamento posterior (ex.: no MEGA). Se o ficheiro de saída já estiver armazenado
-    localmente, não repete os downloads ao NCBI.
+    Extrai variantes naturais (hits do BLAST) e guarda em FASTA para alinhamento.
+    A query original é adicionada em primeiro lugar (referência).
     """
     if os.path.exists(nome_do_ficheiro):
         print(f"Ficheiro {nome_do_ficheiro} já existe localmente.")
         return
 
     Entrez.email = email
-    lista_ids_proteinas = []
+    Entrez.tool = "BioinformaticsLab2026_Group3"
 
     if isinstance(resultado_blast, dict):
-        if not resultado_blast:
-            return
-        resultado_blast = list(resultado_blast.values())[0]
+        resultado_blast = list(resultado_blast.values())[0] if resultado_blast else None
+    if not resultado_blast:
+        return
 
-    with open(nome_do_ficheiro, "w", encoding="utf-8") as ficheiro_saida:
+    lista_ids_proteinas = []
+    vistos = set()
+    conta = 0
 
-        # Adiciona a sequência query original como referência
+    with open(nome_do_ficheiro, "w", encoding="utf-8") as saida:
+        # Query primeiro (referência)
         try:
-            with open(ficheiro_original, "r", encoding="utf-8") as f_orig:
-                conteudo = f_orig.read().strip()
-                if conteudo:
-                    ficheiro_saida.write(conteudo + "\n\n")
-            print("A query original foi adicionada com sucesso.")
+            with open(ficheiro_original, "r", encoding="utf-8") as f:
+                conteudo = f.read().strip()
+            if conteudo:
+                saida.write(conteudo + "\n")
+            print("Query original adicionada.")
         except Exception as e:
-            print(f"Não consegui ler o ficheiro original: {e}")
+            print(f"Erro ao ler ficheiro original: {e}")
 
-        conta = 0
-        for alinhamento in resultado_blast.alignments:
+        for aln in resultado_blast.alignments:
             if conta >= quantidade:
                 break
-
-            hsp = alinhamento.hsps[0]
-
-            # Ignora apenas sequências 100% idênticas que cubram a query toda
-            if hsp.identities == hsp.align_length and hsp.align_length == resultado_blast.query_letters:
-                print(f"-> A ignorar {alinhamento.accession} (100% igual à query)")
+            if aln.accession in vistos:
                 continue
 
-            accession = alinhamento.accession
+            hsp = aln.hsps[0]
+            if hsp.identities == hsp.align_length and hsp.align_length == resultado_blast.query_length:
+                print(f"-> Ignorado {aln.accession} (100% igual à query)")
+                continue
+
+            vistos.add(aln.accession)
 
             if database == "nucleotide":
-                start = hsp.sbjct_start
-                end = hsp.sbjct_end
-
-                if start < end:
-                    s_start, s_end, strand_val = start, end, 1
-                else:
-                    s_start, s_end, strand_val = end, start, 2
-
+                start, end = hsp.sbjct_start, hsp.sbjct_end
+                s_start, s_end, strand = (
+                    (start, end, 1) if start < end else (end, start, 2)
+                )
                 try:
-                    handle = Entrez.efetch(
-                        db="nucleotide",
-                        id=accession,
-                        rettype="fasta",
-                        retmode="text",
-                        seq_start=s_start,
-                        seq_stop=s_end,
-                        strand=strand_val
+                    h = Entrez.efetch(
+                        db="nucleotide", id=aln.accession, rettype="fasta",
+                        retmode="text", seq_start=s_start, seq_stop=s_end, strand=strand
                     )
-                    seq_dados = handle.read().strip()
-                    ficheiro_saida.write(seq_dados + "\n\n")
-                    handle.close()
+                    saida.write(h.read().strip() + "\n")
+                    h.close()
+                    time.sleep(0.34)
                     conta += 1
                 except Exception as e:
-                    print(f"Erro ao baixar região de {accession}: {e}")
-
+                    print(f"Erro em {aln.accession}: {e}")
             else:
-                lista_ids_proteinas.append(accession)
+                lista_ids_proteinas.append(aln.accession)
                 conta += 1
 
-        # Download em lote para proteínas
         if database == "protein" and lista_ids_proteinas:
             try:
-                handle = Entrez.efetch(
-                    db="protein",
-                    id=lista_ids_proteinas,
-                    rettype="fasta",
-                    retmode="text"
+                h = Entrez.efetch(
+                    db="protein", id=lista_ids_proteinas,
+                    rettype="fasta", retmode="text"
                 )
-                dados_prot = handle.read().strip()
-                ficheiro_saida.write(dados_prot + "\n\n")
-                handle.close()
-                print("As proteínas foram guardadas.")
+                saida.write(h.read().strip() + "\n")
+                h.close()
+                print("Proteínas guardadas.")
             except Exception as e:
                 print(f"Erro ao baixar proteínas: {e}")
-
-        elif database == "nucleotide" and conta > 0:
-            print("Regiões de genes guardadas.")
-
-        elif conta == 0:
-            print("Não foram encontradas variantes novas para guardar.")
 
 
 def identificar_mutacoes(ficheiro_alinhado):
     """
-    Lê um alinhamento múltiplo em formato FASTA (ex.: exportado do MEGA ou MAFFT)
-    e compara a primeira sequência (referência/query) com cada variante.
-
-    Devolve um dicionário {id_variante: [lista de mutações]}.
+    Compara a primeira sequência (referência/query) com as restantes e devolve
+    {id_variante: [lista de mutações]} com tipo (sub/ins/del).
     """
     if not os.path.exists(ficheiro_alinhado):
-        print(f"Ficheiro de alinhamento não encontrado: {ficheiro_alinhado}")
+        print(f"Ficheiro não encontrado: {ficheiro_alinhado}")
         return {}
 
     alinhamento = AlignIO.read(ficheiro_alinhado, "fasta")
     if len(alinhamento) < 2:
-        print("O alinhamento precisa de pelo menos 2 sequências.")
+        print("Precisas de pelo menos 2 sequências.")
         return {}
 
-    referencia = alinhamento[0]
-    ref_seq = str(referencia.seq)
+    ref_seq = str(alinhamento[0].seq)
     mutacoes_por_variante = {}
-
-    print(f"\n=== MUTAÇÕES EM RELAÇÃO A: {referencia.id} ===")
+    print(f"\n=== MUTAÇÕES EM RELAÇÃO A: {alinhamento[0].id} ===")
 
     for record in alinhamento[1:]:
         var_seq = str(record.seq)
         mutacoes = []
-        pos_real = 0  # Posição na sequência de referência (ignorando gaps na ref)
-
+        pos_real = 0
         for res_ref, res_var in zip(ref_seq, var_seq):
             if res_ref != "-":
                 pos_real += 1
-            if res_ref != res_var:
-                pos_label = str(pos_real) if res_ref != "-" else f"{pos_real}_ins"
-                mutacoes.append(f"pos {pos_label}: {res_ref} -> {res_var}")
+            if res_ref == res_var:
+                continue
+            if res_ref == "-":
+                tipo, pos_label = "ins", f"{pos_real}_ins"
+            elif res_var == "-":
+                tipo, pos_label = "del", str(pos_real)
+            else:
+                tipo, pos_label = "sub", str(pos_real)
+            mutacoes.append(f"pos {pos_label}: {res_ref}->{res_var} ({tipo})")
 
         mutacoes_por_variante[record.id] = mutacoes
-        print(f"\nVariante: {record.id} ({len(mutacoes)} diferenças)")
+        print(f"\n{record.id} ({len(mutacoes)} dif.)")
         if mutacoes:
             print("  " + ", ".join(mutacoes[:15]) + (" ..." if len(mutacoes) > 15 else ""))
 
     return mutacoes_por_variante
 
 
+def anotar_variantes_engineered(lista_mutacoes, referencia_fasta):
+    """
+    Anota variantes engineered da literatura (formato 1-letter, ex.: 'A123V').
+    Valida o resíduo na referência e devolve lista de dicionários.
+    """
+    seq = ""
+    with open(referencia_fasta, "r", encoding="utf-8") as f:
+        for linha in f:
+            linha = linha.strip()
+            if linha and not linha.startswith(">"):
+                seq += linha
+
+    if not seq:
+        print("Sequência de referência vazia.")
+        return []
+
+    print(f"\n=== VARIANTES ENGINEERED (referência: {referencia_fasta}) ===")
+    anotacoes = []
+    for mut in lista_mutacoes:
+        m = re.match(r"^([A-Z])(\d+)([A-Z])$", mut.upper())
+        if not m:
+            print(f"  {mut}: formato inválido (esperado ex.: A123V)")
+            continue
+        wt, pos, mt = m.group(1), int(m.group(2)), m.group(3)
+        res_real = seq[pos - 1] if 0 < pos <= len(seq) else "?"
+        ok = "OK" if res_real == wt else f"AVISO: ref tem {res_real}"
+        anotacoes.append({"mutacao": mut, "pos": pos, "wt": wt, "mt": mt,
+                          "ref_real": res_real, "ok": ok})
+        print(f"  {mut}: pos {pos} ref={res_real} ({ok}) → mutante {mt}")
+
+    return anotacoes
+
+
 if __name__ == "__main__":
-    # Exemplo de utilização (ajusta os nomes dos ficheiros e o email)
     from blast import run_blast
 
     email = "...@email.com"
@@ -204,53 +198,18 @@ if __name__ == "__main__":
     fasta_variantes = "variantes_para_mega.fasta"
     fasta_alinhado = "variantes_alinhadas.fasta"
 
-    # 1. Carrega ou corre o BLASTp
+    # 1. BLASTp
     resultados = run_blast(fasta_query, "blastp", "nr")
 
-    # 2. Mostra o resumo estatístico dos melhores hits
+    # 2. Resumo dos hits (identidade, cobertura, E-value)
     mostrar_resultados(resultados)
 
-    # 3. Guarda as variantes naturais para alinhar no MEGA ou MAFFT
+    # 3. Variantes naturais (para alinhar no MEGA/MAFFT)
     guardar_para_mega(
         resultado_blast=resultados,
         email=email,
         database="protein",
         nome_do_ficheiro=fasta_variantes,
         quantidade=10,
-        ficheiro_original=fasta_query
+        ficheiro_original=fasta_query,
     )
-
-    # 4. Depois de alinhar o ficheiro FASTA, identifica as mutações exatas
-    for record in alinhamento[1:]:
-    var_seq = str(record.seq)
-    mutacoes = []
-    pos_real = 0
-    """
-    Compara os resíduos das sequências e atualiza a posição
-    na referência, ignorando os gaps
-    """
-    for res_ref, res_var in zip(ref_seq, var_seq):
-        if res_ref != "-":
-            pos_real += 1
-
-        # Identifica e classifica as diferenças encontradas
-        if res_ref != res_var:
-            pos_label = str(pos_real) if res_ref != "-" else f"{pos_real}_ins"
-
-            if res_ref == "-":
-                tipo = "Inserção"
-            elif res_var == "-":
-                tipo = "Deleção"
-            else:
-                tipo = "Substituição"
-
-            mutacoes.append(f"pos {pos_label}: {res_ref} -> {res_var} ({tipo})")
-
-    # Guarda as diferenças e apresenta as primeiras 15 de cada sequência
-    mutacoes_por_variante[record.id] = mutacoes
-    print(f"\nVariante: {record.id} ({len(mutacoes)} diferenças)")
-
-    if mutacoes:
-        print("  " + ", ".join(mutacoes[:15]) + (" ..." if len(mutacoes) > 15 else ""))
-
-return mutacoes_por_variante
