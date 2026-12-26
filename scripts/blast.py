@@ -1,0 +1,123 @@
+from Bio.Seq import Seq
+from Bio.SeqRecord import SeqRecord
+from Bio import SeqIO
+from Bio.Blast import NCBIWWW, NCBIXML
+from io import StringIO
+import os
+import re
+
+def run_blast(input_data, program, database, hitlist_size=500, e_value=10.0, low_complexity_filter=False, save_xml=True, entrez_query=None):
+    """
+    Corre um BLAST remoto através do NCBIWWW.qblast.
+
+    Parâmetros:
+    - input_data: sequência (str), objeto SeqRecord ou caminho para ficheiro FASTA
+    - program: tipo de programa ('blastn', 'blastp', etc.)
+    - database: base de dados alvo ('nt', 'nr', etc.)
+    - hitlist_size: limite máximo de alinhamentos a devolver (por defeito 500)
+    - e_value: valor de corte para o E-value (por defeito 10.0)
+    - low_complexity_filter: ativa/desativa filtro de baixa complexidade (por defeito False)
+    - save_xml: guarda o ficheiro XML no disco se True
+    - entrez_query: filtro opcional para a pesquisa no NCBI (por defeito None)
+
+    Retorna:
+    - dict: dicionário com chaves "seq_1", "seq_2", ... e os respetivos objetos Blast record do Biopython.
+    """
+    
+    # Valida e carrega as sequências consoante o tipo de entrada
+    if isinstance(input_data, str) and os.path.isfile(input_data):
+        seq_records = list(SeqIO.parse(input_data, "fasta"))
+    elif isinstance(input_data, str):
+        seq_records = [SeqRecord(Seq(input_data), id="input_sequence")]
+    elif isinstance(input_data, SeqRecord):
+        seq_records = [input_data]
+    else:
+        raise TypeError("input_data inválido")
+
+    resultados = {}
+
+    for i, seq in enumerate(seq_records, start=1):
+        seq_str = str(seq.seq)
+
+        # Define o nome do ficheiro XML (usa o GeneID se existir, senão usa o ID da sequência)
+        match = re.search(r'\[GeneID=(\d+)\]', seq.description)
+        if match:
+            safe_id = match.group(1)
+        else:
+            safe_id = re.sub(r'[^A-Za-z0-9_\-]', '_', seq.id)
+        xml_name = f"blast_result_{safe_id}_{program}.xml"
+
+        # Evita repetir a pesquisa ao NCBI se o ficheiro já estiver guardado localmente
+        if os.path.exists(xml_name):
+            print(f"A carregar {xml_name} (em cache)")
+            with open(xml_name, "r", encoding="utf-8") as f:
+                xml_text = f.read()
+        else:
+            print(f"A correr {program} -> {xml_name}")
+            # Submete a query ao serviço qblast do NCBI
+            handle = NCBIWWW.qblast(
+                program=program,
+                database=database,
+                sequence=seq_str,
+                hitlist_size=hitlist_size,
+                expect=e_value,
+                entrez_query=entrez_query,
+                filter='L' if low_complexity_filter else 'F',  # 'F' remove o filtro
+                format_type='XML'
+            )
+            xml_text = handle.read()
+            handle.close()
+
+            # Guarda o resultado bruto em XML para uso futuro
+            if save_xml:
+                with open(xml_name, "w", encoding="utf-8") as f:
+                    f.write(xml_text)
+            
+        # Faz o parsing do XML e guarda o registo no dicionário
+        blast_record = NCBIXML.read(StringIO(xml_text))
+        resultados[f"seq_{i}"] = blast_record
+
+    return resultados
+
+
+def get_top_hits(blast_record, top_n=10):
+    """
+    Extrai os dados principais dos primeiros N alinhamentos de um registo BLAST.
+
+    Parâmetros:
+    - blast_record: objeto BLAST devolvido pelo NCBIXML.read
+    - top_n: quantidade de hits a extrair (por defeito 10)
+
+    Retorna:
+    - List[Dict]: lista de dicionários com a informação de cada hit e dos seus HSPs.
+    """
+    top_hits = []
+    alignments = blast_record.alignments[:top_n]
+    
+    # Percorre os alinhamentos selecionados e recolhe os metadados
+    for i, aln in enumerate(alignments, start=1):
+        hit_data = {
+            "hit_number": i,
+            "accession": aln.accession,
+            "definition": aln.hit_def,
+            "hsps": []
+        }
+        # Recolhe as métricas estatísticas de cada HSP
+        for hsp in aln.hsps:
+            hsp_data = {
+                "e_value": hsp.expect,
+                "score": hsp.score,
+                "bit_score": hsp.bits,
+                "query_start": hsp.query_start,
+                "query_end": hsp.query_end,
+                "subject_start": hsp.sbjct_start,
+                "subject_end": hsp.sbjct_end,
+                "align_length": hsp.align_length,
+                "identities": hsp.identities,
+                "gaps": hsp.gaps
+            }
+            hit_data["hsps"].append(hsp_data)
+
+        top_hits.append(hit_data)
+
+    return top_hits
