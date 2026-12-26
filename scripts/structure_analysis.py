@@ -4,30 +4,42 @@ from Bio import SeqIO
 from Bio.PDB import PDBList, PDBParser, MMCIFParser, is_aa
 
 
-def descarregar_pdb(pdb_id):
-    """Descarrega uma estrutura experimental do PDB."""
+def descarregar_pdb(pdb_id, pasta="protein_results"):
+    """Descarrega uma estrutura experimental do PDB (mmCif) e devolve o caminho."""
+    os.makedirs(pasta, exist_ok=True)
     pdbl = PDBList()
-    return pdbl.retrieve_pdb_file(pdb_id, pdir=".", file_format="mmCif")
+    caminho = pdbl.retrieve_pdb_file(
+        pdb_id, pdir=pasta, file_format="mmCif", overwrite=False
+    )
+    return caminho
 
 
-def descarregar_alphafold(uniprot_id, fasta):
-    """Descarrega uma estrutura prevista que corresponda à proteína do FASTA."""
+def descarregar_alphafold(uniprot_id, fasta, pasta="protein_results"):
+    """Descarrega o modelo AlphaFold que corresponde à sequência do FASTA."""
+    os.makedirs(pasta, exist_ok=True)
     sequencia = str(SeqIO.read(fasta, "fasta").seq).upper().removesuffix("*")
+
     url = f"https://alphafold.ebi.ac.uk/api/prediction/{uniprot_id}"
     resposta = requests.get(url, timeout=60)
     if resposta.status_code != 200:
         print("Erro ao contactar o AlphaFold.")
         return None
 
-    # Verifica se o modelo corresponde à sequência completa da proteína.
-    for modelo in resposta.json():
-        if (modelo.get("sequence", modelo.get("uniprotSequence")) == sequencia
-                and modelo.get("sequenceStart", modelo.get("uniprotStart")) == 1
-                and modelo.get("sequenceEnd", modelo.get("uniprotEnd")) == len(sequencia)
-                and modelo.get("pdbUrl")):
-            nome = os.path.basename(modelo["pdbUrl"])
+    modelos = resposta.json()
+    if not isinstance(modelos, list):
+        print("Resposta inesperada do AlphaFold.")
+        return None
+
+    for modelo in modelos:
+        seq = modelo.get("sequence") or modelo.get("uniprotSequence")
+        inicio = modelo.get("sequenceStart") or modelo.get("uniprotStart")
+        fim = modelo.get("sequenceEnd") or modelo.get("uniprotEnd")
+        pdb_url = modelo.get("pdbUrl")
+
+        if seq == sequencia and inicio == 1 and fim == len(sequencia) and pdb_url:
+            nome = os.path.join(pasta, os.path.basename(pdb_url))
             if not os.path.exists(nome):
-                ficheiro = requests.get(modelo["pdbUrl"], timeout=60)
+                ficheiro = requests.get(pdb_url, timeout=60)
                 if ficheiro.status_code != 200:
                     print("Erro ao descarregar a estrutura.")
                     return None
@@ -40,17 +52,16 @@ def descarregar_alphafold(uniprot_id, fasta):
 
 
 def ler_estrutura(ficheiro):
-    """Lê a estrutura tridimensional com Biopython."""
+    """Lê a estrutura tridimensional com Biopython (.cif ou .pdb)."""
     if ficheiro.endswith(".cif"):
         parser = MMCIFParser(QUIET=True)
     else:
         parser = PDBParser(QUIET=True)
-
     return parser.get_structure("proteina", ficheiro)
 
 
-def analisar_estrutura(ficheiro, alphafold=False):
-    """Apresenta as cadeias, os aminoácidos e, se aplicável, a confiança."""
+def resumo_estrutura(ficheiro, alphafold=False):
+    """Mostra cadeias, nº de aminoácidos e (se AlphaFold) pLDDT médio."""
     estrutura = ler_estrutura(ficheiro)
     modelo = estrutura[0]
 
@@ -58,11 +69,10 @@ def analisar_estrutura(ficheiro, alphafold=False):
         residuos = []
         confianca = []
 
-        # Conta apenas aminoácidos e recolhe o pLDDT em modelos AlphaFold.
         for residuo in cadeia:
             if is_aa(residuo):
                 residuos.append(residuo.resname)
-                if alphafold and "CA" in residuo:
+                if alphafold and residuo.has_id("CA"):
                     confianca.append(residuo["CA"].bfactor)
 
         print(f"Cadeia: {cadeia.id}")
@@ -74,11 +84,13 @@ def analisar_estrutura(ficheiro, alphafold=False):
 
 
 def distancia_residuos(ficheiro, cadeia, posicao1, posicao2):
-    """Calcula a distância em Å entre os carbonos alfa de dois resíduos."""
+    """Calcula a distância em Å entre os carbonos alfa de dois resíduos.
+    Devolve None se algum dos resíduos não existir na cadeia."""
     estrutura = ler_estrutura(ficheiro)
-
-    # As posições devem corresponder à numeração da estrutura.
-    atomo1 = estrutura[0][cadeia][posicao1]["CA"]
-    atomo2 = estrutura[0][cadeia][posicao2]["CA"]
-
+    try:
+        atomo1 = estrutura[0][cadeia][posicao1]["CA"]
+        atomo2 = estrutura[0][cadeia][posicao2]["CA"]
+    except KeyError:
+        print(f"Resíduo ou átomo CA em falta: {posicao1} / {posicao2} na cadeia {cadeia}")
+        return None
     return float(atomo1 - atomo2)
