@@ -28,9 +28,9 @@ Contém os *scripts* principais desenvolvidos em Python, ficheiros de reprodutib
 
 - `XXX.fasta` – sequência nucleotídica do gene
 - `XXX_translated.fasta` – sequência proteica associada
-- `blast_result_XXX_blastp.xml` (e/ou `.tsv`) – resultados BLASTP em *cache* (com registo dos filtros/exclusões aplicadas)
-- `hits_aligned_XXX.fasta` – homólogos alinhados para o gene em causa
-- `phylo_XXX.png` (ou `.jpeg`) – árvore filogenética do gene com os seus homólogos
+- `blast_result_XXX.xml e blast_result_XXX_blastp.xml` – resultados BLASTN e BLASTP, respetivamente.
+- `hits_aligned_XXX.fasta` – homólogos alinhados para construir a árvore filogenética:
+- `phylo_XXX.png` (ou `.jpeg`) 
 - `interpro_XXX.*` / `cdd_XXX.png` – domínios conservados, posições e sítios catalíticos/funcionais
 - `estrutura_XXX.*` – estrutura/modelo (PDB ou AlphaFold com confiança) e anotações de variantes (naturais e engenheiradas)
 
