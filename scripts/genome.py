@@ -56,7 +56,7 @@ def extrair_gene(cod_NCBI, gene_id):
                 db_xref = feature.qualifiers.get("db_xref", [])
 
                 # Extrai a sequência nucleotídica correspondente e guarda em FASTA
-                gene_seq = genome.seq[start:end]
+                gene_seq = feature.extract(genome.seq)
 
                 record = SeqRecord(
                     gene_seq,
