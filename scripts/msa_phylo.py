@@ -47,7 +47,8 @@ def msa_from_blastp_xml(
     print(f" - {query.description}")
 
     if not blast_record.alignments:
-        raise ValueError("O XML não contém alinhamentos BLASTp.")
+        print("O XML não contém alinhamentos BLASTp.")
+        return None
 
     # Vai buscar a sequência completa de cada hit ao NCBI
     for aln in blast_record.alignments[:n_hits]:
