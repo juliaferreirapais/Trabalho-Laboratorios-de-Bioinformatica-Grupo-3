@@ -114,7 +114,7 @@ def run_mafft(
 def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict):
     """
     Constrói e apresenta graficamente uma árvore filogenética a partir do alinhamento múltiplo.
-    Calcula a matriz de distâncias com base na identidade entre aminoácidos e aplica o método UPGMA.
+    Calcula a matriz de distâncias com base na identidade entre aminoácidos.
     """
 
     alignment = AlignIO.read(aligned_fasta, "fasta")
