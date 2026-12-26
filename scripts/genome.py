@@ -37,6 +37,48 @@ def _replicon_info(genome):
     }
 
 
+def listar_registos(email, termo, db="nucleotide", retmax=20, api_key=None):
+    """
+    Lista registos disponíveis no NCBI para um termo de pesquisa (ex.: organismo,
+    gene, 'complete genome'), devolvendo accession, título, comprimento e data de
+    atualização. Serve para explorar variantes e escolher o registo mais completo
+    e atualizado antes de o descarregar com buscar_genoma.
+    """
+    Entrez.email = email
+    Entrez.tool = "BioinformaticsLab2026_Group3"
+    if api_key:
+        Entrez.api_key = api_key
+
+    handle = Entrez.esearch(db=db, term=termo, retmax=retmax)
+    search = Entrez.read(handle)
+    handle.close()
+    ids = search.get("IdList", [])
+    if not ids:
+        print(f"Sem resultados para: {termo}")
+        return []
+
+    handle = Entrez.esummary(db=db, id=",".join(ids))
+    summaries = Entrez.read(handle)
+    handle.close()
+
+    registos = []
+    for s in summaries:
+        registos.append({
+            "caption": s.get("Caption", ""),
+            "accession": s.get("Accession", ""),
+            "title": s.get("Title", ""),
+            "length": s.get("Slen", ""),
+            "update_date": s.get("UpdateDate", ""),
+        })
+
+    for r in registos:
+        print(
+            f"{r['accession']:<15} | {r['length']:>10} | "
+            f"{r['update_date']:<12} | {r['title']}"
+        )
+    return registos
+
+
 def buscar_genoma(email, cod_NCBI, api_key=None, output_dir=".", force_download=False):
     """
     Faz o download de um genoma no NCBI e guarda-o localmente em formato GenBank (.gb),
