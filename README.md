@@ -36,4 +36,4 @@ Contém os *scripts* principais desenvolvidos em Python, ficheiros de reprodutib
 
 ## Análise dos Resultados
 
-A análise e interpretação detalhada dos resultados obtidos neste trabalho — incluindo a síntese da rede da turma após as apresentações e os créditos — encontra-se disponível no portfólio do grupo: **https://padlet.com/marianacbelo/grupo-3-trabalho-de-laboratorios-de-bioinformatica-s026qwtqjcfka3gxngrn**
+A análise e interpretação detalhada dos resultados obtidos neste trabalho encontra-se disponível no portfólio do grupo: **https://padlet.com/marianacbelo/grupo-3-trabalho-de-laboratorios-de-bioinformatica-s026qwtqjcfka3gxngrn**
