@@ -123,7 +123,7 @@ def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict):
     dm = calculator.get_distance(alignment)
 
     constructor = DistanceTreeConstructor()
-    tree = constructor.upgma(dm)
+    tree = constructor.nj(dm)
 
     # Remove os nomes automáticos dos nós internos para limpar o gráfico
     for clade in tree.get_nonterminals():
@@ -152,7 +152,7 @@ def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict):
     return tree
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
 
     xml_file = "...blastp.xml"
     query_fasta = "..._protein.fasta"  # TEM de ser o FASTA da proteína, não do gene!
