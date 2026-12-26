@@ -44,8 +44,9 @@ def _guardar_json(dados, ficheiro):
 def buscar_uniprot(gene, fasta, organismo="Alcanivorax borkumensis",
                    pasta="protein_results"):
     """Procura entradas UniProt por gene e espécie e verifica a sequência.
-    Devolve apenas entradas com sequência idêntica ao FASTA. Se a pesquisa já
-    estiver armazenada localmente, lê o JSON em vez de repetir o pedido.
+    Devolve apenas entradas com sequência idêntica ao FASTA, com as Swiss-Prot
+    (curadas) primeiro e as TrEMBL (hipótese) depois. Se a pesquisa já estiver
+    armazenada localmente, lê o JSON em vez de repetir o pedido.
     """
     _, sequencia = ler_proteina(fasta)
     query = f'gene_exact:{gene} AND organism_name:"{organismo}"'
@@ -68,6 +69,7 @@ def buscar_uniprot(gene, fasta, organismo="Alcanivorax borkumensis",
                     "organismo": entrada.get("organism", {}).get("scientificName"),
                     "taxon_id": entrada.get("organism", {}).get("taxonId"),
                     "tipo_entrada": entrada.get("entryType"),
+                    "reviewed": "Swiss-Prot" in str(entrada.get("entryType", "")),
                     "referencias_ncbi": [
                         x for x in entrada.get("uniProtKBCrossReferences", [])
                         if x.get("database") in ("RefSeq", "EMBL")
@@ -76,6 +78,8 @@ def buscar_uniprot(gene, fasta, organismo="Alcanivorax borkumensis",
         url = resposta.links.get("next", {}).get("url")
         params = None
 
+    # Swiss-Prot primeiro (curado), TrEMBL depois (hipótese)
+    resultados.sort(key=lambda x: 0 if x["reviewed"] else 1)
     _guardar_json(resultados, ficheiro)
     return resultados
 
@@ -120,7 +124,7 @@ def analisar_uniprot(accession, fasta, pasta="protein_results"):
 
 
 def correr_interproscan(fasta, interproscan_path="interproscan.sh",
-                       pasta="protein_results"):
+                        pasta="protein_results"):
     """Executa InterProScan 5 localmente e guarda o TSV.
 
     Requer InterProScan e as suas bases instaladas; não é necessário para
@@ -148,15 +152,16 @@ def ler_interproscan(ficheiro_tsv):
     """Extrai as assinaturas, posições e scores do TSV do InterProScan 5.
 
     O campo score pode ser um E-value, outro score ou '-',
-    dependendo da base de dados de origem.
+    dependendo da base de dados de origem. Linhas curtas ou com protein_id
+    '-1' são ignoradas.
     """
     resultados = []
     with open(ficheiro_tsv, encoding="utf-8") as f:
         for linha in csv.reader(f, delimiter="\t"):
-            if not linha:
+            if not linha or len(linha) < 11:
                 continue
-            if len(linha) < 11:
-                raise ValueError("Linha TSV inválida.")
+            if linha[0] == "-1":
+                continue
             resultados.append({
                 "protein_id": linha[0],
                 "base_dados": linha[3],
@@ -171,6 +176,40 @@ def ler_interproscan(ficheiro_tsv):
                 "pathways": linha[14] if len(linha) > 14 else "-"
             })
     return resultados
+
+
+def descarregar_estrutura(accession, pasta="protein_results"):
+    """Descarrega o modelo AlphaFold (v4) e guarda em cache."""
+    pasta = Path(pasta)
+    pasta.mkdir(parents=True, exist_ok=True)
+    ficheiro = pasta / f"AF-{accession}-F1-model_v4.pdb"
+    if ficheiro.exists():
+        return str(ficheiro)
+    url = f"https://alphafold.ebi.ac.uk/files/AF-{accession}-F1-model_v4.pdb"
+    r = requests.get(url, timeout=60)
+    if r.status_code != 200:
+        return None
+    ficheiro.write_text(r.text)
+    return str(ficheiro)
+
+
+def analisar_estrutura(accession, pasta="protein_results"):
+    """Analisa o modelo AlphaFold: nº de cadeias/resíduos e pLDDT médio."""
+    from Bio.PDB import PDBParser
+    caminho = descarregar_estrutura(accession, pasta)
+    if not caminho:
+        return {"disponivel": False}
+
+    est = PDBParser(QUIET=True).get_structure(accession, caminho)
+    plddt = [a.get_bfactor() for a in est.get_atoms() if a.get_id() == "CA"]
+    return {
+        "disponivel": True,
+        "fonte": "AlphaFoldDB",
+        "caminho": caminho,
+        "n_cadeias": len(list(est.get_chains())),
+        "n_residuos": len(list(est.get_residues())),
+        "plddt_medio": round(sum(plddt) / len(plddt), 2) if plddt else None,
+    }
 
 
 def guardar_resultados(dados, ficheiro):
