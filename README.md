@@ -12,11 +12,13 @@ O mesmo tem como objetivo a análise de quatro genes de *Alcanivorax borkumensis
 
 Contém os *scripts* principais desenvolvidos em Python, ficheiros de reprodutibilidade, dados em *cache* e referências do genoma:
 
-- `codigo/`
-  - `genome.py` – obtenção automatizada de registos/genomas (`.gb`/FASTA), variantes e contexto genómico/vizinhança de `alkB1`, `alkJ`, `alkH` e `alkK`
-  - `blast.py` – execução de BLAST com leitura/escrita em *cache* local para evitar repetir consultas remotas longas
+- `scripts/`
+  - `genome.py` – download do genoma no NCBI e extração dos genes e respetivas CDS
+  - `blast.py` – execução de BLAST 
   - `msa_phylo.py` – alinhamento múltiplo e reconstrução filogenética **individual** de cada gene com os respetivos homólogos (sem alinhar os 4 genes entre si)
-  - `analise_sk2.ipynb` – *Jupyter notebook* executável do princípio ao fim que carrega resultados em *cache* quando existem
+  - `protein_analysis.py` - cálculo das propriedades das proteínas, pesquisa no UniProt e leitura de resultados do InterProScan
+  - `structure_analysis.py` - obtenção das estruturas do PBD/AlphaFold, leitura da confiança (pLDDT) e cálculo da distância entre resíduos
+  - `variants_analysis.py` - identificação e classificação de variantes
 - `requirements.txt` (ou `environment.yml`) – lista de dependências para reproduzir o ambiente limpo
 - `cache/` – resultados guardados de execuções remotas (ex. XML/TSV de BLAST e registos descarregados)
 - `GCF_000009365.1.gb` (ou registo GenBank da montagem de referência de *A. borkumensis* SK2) – ficheiro de referência do genoma
