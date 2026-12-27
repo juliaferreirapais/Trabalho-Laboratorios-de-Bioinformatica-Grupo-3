@@ -100,7 +100,7 @@ def buscar_genoma(email, cod_NCBI, api_key=None, output_dir=".", force_download=
         handle = Entrez.efetch(
             db="nucleotide",
             id=cod_NCBI,
-            rettype="gb",
+            rettype="gbwithparts",
             retmode="text",
         )
         records = list(SeqIO.parse(handle, "genbank"))
