@@ -56,6 +56,8 @@ def guardar_para_mega(resultado_blast, email, database,
     lista_ids_proteinas = []
     vistos = set()
     conta = 0
+    # Uso esta variável para saber se algum download falhou.
+    conta_erros = False
 
     with open(nome_do_ficheiro, "w", encoding="utf-8") as saida:
         # Query primeiro (referência)
@@ -67,6 +69,11 @@ def guardar_para_mega(resultado_blast, email, database,
             print("Query original adicionada.")
         except Exception as e:
             print(f"Erro ao ler ficheiro original: {e}")
+            # Paro aqui porque, sem a query, a primeira variante passava a ser a
+            # minha referência e as mutações saíam erradas.
+            saida.close()
+            os.remove(nome_do_ficheiro)  # sem a query não há referência
+            raise
 
         for aln in resultado_blast.alignments:
             if conta >= quantidade:
@@ -97,6 +104,8 @@ def guardar_para_mega(resultado_blast, email, database,
                     conta += 1
                 except Exception as e:
                     print(f"Erro em {aln.accession}: {e}")
+                    # Marco o download como incompleto.
+                    conta_erros = True
             else:
                 lista_ids_proteinas.append(aln.accession)
                 conta += 1
@@ -112,6 +121,15 @@ def guardar_para_mega(resultado_blast, email, database,
                 print("Proteínas guardadas.")
             except Exception as e:
                 print(f"Erro ao baixar proteínas: {e}")
+                # Marco o download como incompleto.
+                conta_erros = True
+
+    # Não deixa um ficheiro incompleto a servir de cache na próxima execução
+    # Apago o ficheiro incompleto, porque na execução seguinte o script
+    # achava que já estava feito e não voltava a descarregar.
+    if conta_erros:
+        os.remove(nome_do_ficheiro)
+        print("Download incompleto: ficheiro removido. Volta a correr.")
 
 
 def identificar_mutacoes(ficheiro_alinhado):
