@@ -1,0 +1,5 @@
+biopython
+requests
+matplotlib>=3.6
+ipykernel
+jupyter
