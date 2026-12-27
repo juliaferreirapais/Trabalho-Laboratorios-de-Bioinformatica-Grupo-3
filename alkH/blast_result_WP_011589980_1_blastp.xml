@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1074297</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>484</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1074297</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>484</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|P12693.1|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase [Ectopseudomonas oleovorans]</Hit_def>
+  <Hit_accession>P12693</Hit_accession>
+  <Hit_len>483</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>652.514</Hsp_bit-score>
+      <Hsp_score>1682</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>16</Hsp_query-from>
+      <Hsp_query-to>483</Hsp_query-to>
+      <Hsp_hit-from>13</Hsp_hit-from>
+      <Hsp_hit-to>482</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>308</Hsp_identity>
+      <Hsp_positive>382</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>470</Hsp_align-len>
+      <Hsp_qseq>TADTIDS--VFSALQRAQLARRASFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDKVLMEDRHSLIHLLFPPYTGWVRQLINAAVRIL</Hsp_qseq>
+      <Hsp_hseq>SADTHSALEVFNLQKVASSARRGKFGIAERIAALNLLKETIQRREPEIIAALAADFRKPASEVKLTEIFPVLQEINHAKRNLKDWMKPRRVRAALSVAGTRAGLRYEPKGVCLIIAPWNYPFNLSFGPLVSALAAGNSVVIKPSELTPHTATLIGSIVREAFSVDLVAVVEGDAAVSQELLALPFDHIFFTGSPRVGKLVMEAASKTLASVTLELGGKSPTIIGPTANLPKAARNIVWGKFSNNGQTCIAPDHVFVHRCIAQKFNEILVKEIVRVYGKDFAAQRRSADYCRIVNDQHFNRINKLLTDAKAKGAKILQGGQVDATERLVVPTVLSNVTAAMDINHEEIFGPLLPIIEYDDIDSVIKRVNDGDKPLALYVFSEDKQFVNNIVARTSSGSVGVNLSVVHFLHPNLPFGGVNNSGIGSAHGVYGFRAFSHEKPVLIDKFSITHWLFPPYTKKVKQLIGITVKYL</Hsp_hseq>
+      <Hsp_midline>+ADT  +  VF+  + A  ARR  F +  RIA LN L+++++R E  IIAA AADF+KPA EVKLTE+ PVLQEI HAK++L+ WM+P+   A++ V GT++ +R EPKGVCLIIAPWNYP NL+ GPLVSALAAGNSV+IKPSE+TPHT+ +I +IV E F  DLV+V+EGDAAVSQ+LLALPFDHIFFTGSP VGK+VMEAA+K L SVTLELGGKSPT++GP AN+ KAARNIVWGKF+NNGQTCIAPDHVFVH  IA +FN+ L KEI RVYGK   AQ+ +ADYCRIVN +HF RI+ L+ DAK+KGAKI +GG +D  +  + PT+++NV+  MDI  EE+FGP+LPIIEYDDIDSVI+++ND  KPLALY+F EDK F  +IV +TSSG+VG+NL+VVHFLHPNLPFGGVN+SGIG+AHG YGFR+FSH+K ++ D+ S+ H LFPPYT  V+QLI   V+ L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|P46329.2|</Hit_id>
+  <Hit_def>RecName: Full=Putative aldehyde dehydrogenase AldX [Bacillus subtilis subsp. subtilis str. 168]</Hit_def>
+  <Hit_accession>P46329</Hit_accession>
+  <Hit_len>445</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>384.03</Hsp_bit-score>
+      <Hsp_score>985</Hsp_score>
+      <Hsp_evalue>1.04212e-128</Hsp_evalue>
+      <Hsp_query-from>18</Hsp_query-from>
+      <Hsp_query-to>451</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>437</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>196</Hsp_identity>
+      <Hsp_positive>275</Hsp_positive>
+      <Hsp_gaps>13</Hsp_gaps>
+      <Hsp_align-len>439</Hsp_align-len>
+      <Hsp_qseq>DTIDSVFSALQRAQLARRASFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPK-----WAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK</Hsp_qseq>
+      <Hsp_hseq>DDIQRVFQLQKKQQKALRAS-TAEQRREKLQRFLDSVIAHEEEIIEAIRKDVRKPYHEVKKAEIEGTKKAIRDNMNNLEQWMAPKEVGSSLSPDANGIL------MYEPKGVTLILGPWNYPFMLTMAPLAASLAAGNSAIVKLSDFTMNTSNIAAKVIRDAFDEKEVAIFEGEVEVATELLDQPFDHIFFTGSTNVGKIVMTAAAKHLASVTLELGGKSPTIIDSEYDLMDAAKKIAVGKFVNAGQTCIAPDYLFIKKDVQDRFAGILQTVVNAGFMED-DHTPDRSKFTQIVNDRNFNRVKDLFDDAIERGAEVVFGGVFDASDRTISPTVLKNVTPDMKIMQEEIFASILPMMNYEDIDEVIDYVNDRDKPLALYVFSKNQDLIDNVLQHTTSGNAAINDVVVHFSDVNLPFGGVNTSGIGSYHGVYGFKEFSHEK</Hsp_hseq>
+      <Hsp_midline>D I  VF   ++ Q A RAS T + R  +L +  DS+  HE  II A   D +KP  EVK  E+    + IR    +L +WM PK      +P + G+L        EPKGV LI+ PWNYP  L + PL ++LAAGNS I+K S+ T +TS + A ++ + F    V++ EG+  V+ +LL  PFDHIFFTGS  VGK+VM AAAK+L SVTLELGGKSPT++    ++  AA+ I  GKF N GQTCIAPD++F+  ++  +F   LQ  +   + +  +     + + +IVN R+F R+ +L DDA  +GA++  GG  D     I+PT++ NV+ DM I +EE+F  ILP++ Y+DID VI+ +ND  KPLALY+F +++    ++++ T+SG   IN  VVHF   NLPFGGVN SGIG+ HG YGF+ FSH+K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|P39616.2|</Hit_id>
+  <Hit_def>RecName: Full=Putative aldehyde dehydrogenase YwdH [Bacillus subtilis subsp. subtilis str. 168]</Hit_def>
+  <Hit_accession>P39616</Hit_accession>
+  <Hit_len>456</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>384.415</Hsp_bit-score>
+      <Hsp_score>986</Hsp_score>
+      <Hsp_evalue>1.05231e-128</Hsp_evalue>
+      <Hsp_query-from>18</Hsp_query-from>
+      <Hsp_query-to>456</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>431</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>195</Hsp_identity>
+      <Hsp_positive>278</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>439</Hsp_align-len>
+      <Hsp_qseq>DTIDSVFSALQRAQLARRASFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDKVLMED</Hsp_qseq>
+      <Hsp_hseq>NSIPSIISK-HKAYFAAGHTRPLESRLNILRKLKQAVRTHEADLIAALYQDLHKSEQEAYSTEIGIVLEEISFVMKRLRKWSKPKRVKTPLTHLGSKSIIIPEPYGTVLVIAPWNYPLQLALSPLIGAIAAGNTVVLKPSEYTPAVSAILSKLISSVFPTDYVAMAEGGPDVSTALLQQPFDYIFFTGSVAVGKIVMEAAAKQLIPVTLELGGKSPCIVHKDADIQLAAKRIVFGKFTNAGQTCIAPDYLFVHEDIKTKLTEEMKRAIREFYGPQPE---RNPQYGKIVSERHYQRLLSFLNDGIP-----LTGGQSDPNHHKIAPTILEQVRDDSPVMQEEIFGPILPLFTYRNIGEVIEKVQSRPKPLALYLFTTNKEIERAVLGNLSFGGGCVNDTLMHVATPYLPFGGVGESGIGSYHGFDSFNTFTHKKSVVKQ</Hsp_hseq>
+      <Hsp_midline>++I S+ S   +A  A   +  L+ R+  L KL+ +++ HE+++IAA   D  K   E   TE+  VL+EI    K LRKW +PK     +  LG+KS + PEP G  L+IAPWNYPL LAL PL+ A+AAGN+V++KPSE TP  S +++ +++  FP D V++ EG   VS  LL  PFD+IFFTGS AVGK+VMEAAAK L  VTLELGGKSP +V  +A+I+ AA+ IV+GKF N GQTCIAPD++FVH +I  +  + +++ I   YG   E       Y +IV+ RH+QR+ + ++D          GG  D + + IAPT++  V +D  + +EE+FGPILP+  Y +I  VIE++   PKPLALY+F  +K   + ++   S G   +N T++H   P LPFGGV  SGIG+ HG   F +F+H K +++ </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|Q2FWX9.1|</Hit_id>
+  <Hit_def>RecName: Full=4,4&apos;-diaponeurosporen-aldehyde dehydrogenase; AltName: Full=4,4&apos;-diaponeurosporenal dehydrogenase [Staphylococcus aureus subsp. aureus NCTC 8325]</Hit_def>
+  <Hit_accession>Q2FWX9</Hit_accession>
+  <Hit_len>459</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>383.259</Hsp_bit-score>
+      <Hsp_score>983</Hsp_score>
+      <Hsp_evalue>3.5053e-128</Hsp_evalue>
+      <Hsp_query-from>40</Hsp_query-from>
+      <Hsp_query-to>475</Hsp_query-to>
+      <Hsp_hit-from>23</Hsp_hit-from>
+      <Hsp_hit-to>453</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>189</Hsp_identity>
+      <Hsp_positive>279</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>439</Hsp_align-len>
+      <Hsp_qseq>LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK--VLMEDR-HSLIHLLFPPYTGWVRQL</Hsp_qseq>
+      <Hsp_hseq>ISFRKEQLKKLSKAIKSYESDILEALYTDLGKNKVEAYATEIGITLKSIKIARKELKNWTKTKNVDTPLYLFPTKSYIKKEPYGTVLIIAPFNYPFQLVFEPLIGAIAAGNTAIIKPSELTPNVARVIKRLINETFDANYIEVIEGGIEETQTLIHLPFDYVFFTGSENVGKIVYQAASENLVPVTLEMGGKSPVIVDETANIKVASERICFGKFTNAGQTCVAPDYILVHESVKDDLITALSKTLREFYGQNIQ---QSPDYGRIVNLKHYHRLTSLLNSAQ---MNIVFGGHSDEDERYIEPTLLDHVTSDSAIMQEEIFGPILPILTYQSLDEAIAFIHQRPKPLSLYLFSEDENATQRVINELSFGGGAINDTLMHLANPKLPFGGVGASGMGRYHGKYSFDTFTHEKSYIFKSTRLESGVHL--PPYKGKFKYI</Hsp_hseq>
+      <Hsp_midline>+  R  QL KL  ++K +ES+I+ A   D  K   E   TE+   L+ I+ A+K L+ W + K     + +  TKS+++ EP G  LIIAP+NYP  L   PL+ A+AAGN+ IIKPSE+TP+ ++VI  ++ ETF  + + VIEG    +Q L+ LPFD++FFTGS  VGK+V +AA++NL  VTLE+GGKSP +V   ANIK A+  I +GKF N GQTC+APD++ VH ++      AL K +   YG+ ++    + DY RIVN +H+ R+++L++ A+     I  GG  D D+ +I PTL+ +V++D  I +EE+FGPILPI+ Y  +D  I  I+  PKPL+LY+F ED++  + ++ + S G   IN T++H  +P LPFGGV  SG+G  HG+Y F +F+H+K  +    R  S +HL  PPY G  + +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|Q5RF60.1|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase family 3 member A2; AltName: Full=Fatty aldehyde dehydrogenase [Pongo abelii]</Hit_def>
+  <Hit_accession>Q5RF60</Hit_accession>
+  <Hit_len>485</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>349.362</Hsp_bit-score>
+      <Hsp_score>895</Hsp_score>
+      <Hsp_evalue>1.47685e-114</Hsp_evalue>
+      <Hsp_query-from>40</Hsp_query-from>
+      <Hsp_query-to>467</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>442</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>178</Hsp_identity>
+      <Hsp_positive>268</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>431</Hsp_align-len>
+      <Hsp_qseq>LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK-VLMED--RHSLIHLLFPP</Hsp_qseq>
+      <Hsp_hseq>LRFRLQQLEALRRMVQEREKDILAAIAADLCKSEFNVYSQEVITVLGEIDFMLENLPEWVTAKPVKKNVLTMLDEAYIQPQPLGVVLIIGAWNYPFVLTIQPLIGAIAAGNAVIIKPSELSENTAKMLAKLLPQYLDQDLYIVINGGVEETTELLKQRFDHIFYTGNTAVGKIVMEAAAKHLTPVTLELGGKSPCYIDKDCDLDIVCRRITWGKYMNCGQTCIAPDYILCEASLQNQIVWKIKETVKEFYGENI---KESPDYERIINLRHFKRILSLLE-----GQKIAFGGETDEATRYIAPTVLTDVDPKTKVMQEEIFGPILPIVPVKNVDEAINFINEREKPLALYVFSHNHKLIKRMIDETSSGGVTGNDVIMHFMLNSFPFGGVGSSGMGAYHGKHSFDTFSHQRPCLLKSLKREGANKLRYPP</Hsp_hseq>
+      <Hsp_midline>L  R+ QL  LR  ++  E +I+AA AAD  K    V   E++ VL EI    ++L +W+  K    ++  +  +++++P+P GV LII  WNYP  L + PL+ A+AAGN+VIIKPSE++ +T+K++A ++ +    DL  VI G    + +LL   FDHIF+TG+ AVGK+VMEAAAK+L  VTLELGGKSP  +  + ++    R I WGK+ N GQTCIAPD++   +++  Q    +++ +   YG+ +   K + DY RI+N RHF+RI +L++     G KI  GG  D    +IAPT++T+V     + +EE+FGPILPI+   ++D  I  IN+  KPLALY+F  +    K ++++TSSG V  N  ++HF+  + PFGGV  SG+GA HG++ F +FSH +  L++   R     L +PP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>sp|P51648.1|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase family 3 member A2; AltName: Full=Aldehyde dehydrogenase 10; AltName: Full=Fatty aldehyde dehydrogenase; AltName: Full=Microsomal aldehyde dehydrogenase [Homo sapiens]</Hit_def>
+  <Hit_accession>P51648</Hit_accession>
+  <Hit_len>485</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>346.665</Hsp_bit-score>
+      <Hsp_score>888</Hsp_score>
+      <Hsp_evalue>1.3096e-113</Hsp_evalue>
+      <Hsp_query-from>40</Hsp_query-from>
+      <Hsp_query-to>467</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>442</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>177</Hsp_identity>
+      <Hsp_positive>266</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>431</Hsp_align-len>
+      <Hsp_qseq>LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK-VLMED--RHSLIHLLFPP</Hsp_qseq>
+      <Hsp_hseq>LRFRLQQLEALRRMVQEREKDILTAIAADLCKSEFNVYSQEVITVLGEIDFMLENLPEWVTAKPVKKNVLTMLDEAYIQPQPLGVVLIIGAWNYPFVLTIQPLIGAIAAGNAVIIKPSELSENTAKILAKLLPQYLDQDLYIVINGGVEETTELLKQRFDHIFYTGNTAVGKIVMEAAAKHLTPVTLELGGKSPCYIDKDCDLDIVCRRITWGKYMNCGQTCIAPDYILCEASLQNQIVWKIKETVKEFYGENI---KESPDYERIINLRHFKRILSLLE-----GQKIAFGGETDEATRYIAPTVLTDVDPKTKVMQEEIFGPILPIVPVKNVDEAINFINEREKPLALYVFSHNHKLIKRMIDETSSGGVTGNDVIMHFTLNSFPFGGVGSSGMGAYHGKHSFDTFSHQRPCLLKSLKREGANKLRYPP</Hsp_hseq>
+      <Hsp_midline>L  R+ QL  LR  ++  E +I+ A AAD  K    V   E++ VL EI    ++L +W+  K    ++  +  +++++P+P GV LII  WNYP  L + PL+ A+AAGN+VIIKPSE++ +T+K++A ++ +    DL  VI G    + +LL   FDHIF+TG+ AVGK+VMEAAAK+L  VTLELGGKSP  +  + ++    R I WGK+ N GQTCIAPD++   +++  Q    +++ +   YG+ +   K + DY RI+N RHF+RI +L++     G KI  GG  D    +IAPT++T+V     + +EE+FGPILPI+   ++D  I  IN+  KPLALY+F  +    K ++++TSSG V  N  ++HF   + PFGGV  SG+GA HG++ F +FSH +  L++   R     L +PP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>sp|Q60HH8.1|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase family 3 member A2; AltName: Full=Fatty aldehyde dehydrogenase [Macaca fascicularis]</Hit_def>
+  <Hit_accession>Q60HH8</Hit_accession>
+  <Hit_len>485</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>346.28</Hsp_bit-score>
+      <Hsp_score>887</Hsp_score>
+      <Hsp_evalue>1.83051e-113</Hsp_evalue>
+      <Hsp_query-from>40</Hsp_query-from>
+      <Hsp_query-to>467</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>442</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>175</Hsp_identity>
+      <Hsp_positive>267</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>431</Hsp_align-len>
+      <Hsp_qseq>LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK-VLMED--RHSLIHLLFPP</Hsp_qseq>
+      <Hsp_hseq>LRFRLQQLEALRRMVQEREKDILAAIAADLCKSELNAYSQEVITVLGEIDFMLENLPEWVTAKPVKKNLLTMMDEAYIQPQPLGVVLIIGAWNYPFVLIIQPLIGAIAAGNAVIIKPSELSENTAKIVAKLLPQYLDQDLYVVINGGVEETTELLKQRFDHIFYTGNTAVGKIVMEAAAKHLTPVTLELGGKSPCYIDKDCDLDIVCRRITWGKYMNCGQTCIAPDYILCEASLQSQIVWKIKETVKEFYGENI---KESPDYERIINLRHFKRILSLLE-----GQKIALGGETDEATRYIAPTVLTDVDPKTKVMQEEIFGPVLPIVPVKNVDEATDFINEREKPLALYVFSHNHKLIKRMIDETSSGGVTGNDVIMHFTLNSFPFGGVGSSGMGAYHGKHSFDTFSHQRPCLLKSLKREGANKLRYPP</Hsp_hseq>
+      <Hsp_midline>L  R+ QL  LR  ++  E +I+AA AAD  K        E++ VL EI    ++L +W+  K    ++  +  +++++P+P GV LII  WNYP  L + PL+ A+AAGN+VIIKPSE++ +T+K++A ++ +    DL  VI G    + +LL   FDHIF+TG+ AVGK+VMEAAAK+L  VTLELGGKSP  +  + ++    R I WGK+ N GQTCIAPD++   +++ +Q    +++ +   YG+ +   K + DY RI+N RHF+RI +L++     G KI  GG  D    +IAPT++T+V     + +EE+FGP+LPI+   ++D   + IN+  KPLALY+F  +    K ++++TSSG V  N  ++HF   + PFGGV  SG+GA HG++ F +FSH +  L++   R     L +PP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>sp|Q84DC3.1|</Hit_id>
+  <Hit_def>RecName: Full=NAD(P)-dependent benzaldehyde dehydrogenase [Pseudomonas putida]</Hit_def>
+  <Hit_accession>Q84DC3</Hit_accession>
+  <Hit_len>436</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>343.199</Hsp_bit-score>
+      <Hsp_score>879</Hsp_score>
+      <Hsp_evalue>6.21917e-113</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>451</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>430</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>178</Hsp_identity>
+      <Hsp_positive>269</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>433</Hsp_align-len>
+      <Hsp_qseq>IDSVFSALQRAQLARRASFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQIND-NPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK</Hsp_qseq>
+      <Hsp_hseq>IDSLFSA-QKAYFATRATADVGFRKQSLERLKEAVINNKEALYSALAEDLGKPKDVVDLAEIGAVLHEIDFALAHLDEWVAPVSVPSPDIIAPSECYVVQEPYGVTYIIGPFNYPVNLTLTPLIGAIIGGNTCIIKPSETTPETSAVIEKIIAEAFAPEYVAVIQGGRDENSHLLSLPFDFIFFTGSPNVGKVVMQAAAKHLTPVVLELGGKCPLIVLPDADLDQTVNQLMFGKFINSGQTCIAPDYLYVHYSVK---DALLERLVERVKTELPEINSTG----KLVTERQVQRLVSLLEATQ---GQVLVGSQADVSKRALSATVVDGVEWNDPLMSEELFGPILPVLEFDSVRTAIDQVNKHHPKPLAVYVFGKDMDVAKGIINQIQSGDAQVNGVMLHAFSPYLPFGGIGASGMGEYHGHFSYLTFTHKK</Hsp_hseq>
+      <Hsp_midline>IDS+FSA Q+A  A RA+  +  R   L +L++++  ++  + +A A D  KP   V L E+  VL EI  A  HL +W+ P   P+   +  ++ +V  EP GV  II P+NYP+NL L PL+ A+  GN+ IIKPSE TP TS VI  I+AE F P+ V+VI+G    +  LL+LPFD IFFTGSP VGKVVM+AAAK+L  V LELGGK P +V P+A++ +    +++GKF N+GQTCIAPD+++VH ++    +  L++ + RV  +  E   +     ++V  R  QR+ +L++  +    ++  G   D  +  ++ T++  V  +  +  EELFGPILP++E+D + + I+Q+N  +PKPLA+Y+F +D   AK I+ Q  SG   +N  ++H   P LPFGG+  SG+G  HG + + +F+H K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>sp|Q9I6C8.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable coniferyl aldehyde dehydrogenase; Short=CALDH [Pseudomonas aeruginosa PAO1]</Hit_def>
+  <Hit_accession>Q9I6C8</Hit_accession>
+  <Hit_len>476</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>338.576</Hsp_bit-score>
+      <Hsp_score>867</Hsp_score>
+      <Hsp_evalue>1.80907e-110</Hsp_evalue>
+      <Hsp_query-from>43</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>40</Hsp_hit-from>
+      <Hsp_hit-to>470</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>177</Hsp_identity>
+      <Hsp_positive>260</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>440</Hsp_align-len>
+      <Hsp_qseq>RIAQLNKLRDSLKRHESNIIAACAADFK-KPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHS----NIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK-VLMEDRHSLIHLLFPPYTGWVRQLI</Hsp_qseq>
+      <Hsp_hseq>RVQWLKALRDLLFKEQQALIEAIDRDFSARSADETLLAEIMPSLHGIHYAAKRVKKWMKPARRAVGLQFQPASAQVVYQPLGVVGVIVPWNYPLFLSIGPLTGALAAGNRVMIKMSESTPATGRLLKDLLARIFPEDQVAVVLGEVDVGVAFSKLPFDHLLFTGATSVGKHVMRAAAENLTPVTLELGGKSPAIVSDSVPMKDAAERIAFGKSLNAGQTCVAPDYVLVPSRRVEEFVSQYKEVVQGFFPRL--------SDNPDYTAIINERQLGRLRGYLDDAREKGATLVPLFA-EGQQRRLPQTLLLNVSDDMKVMQEEIFGPLLPVIPYERLEDALAYVNQRPRPLALYYFGYDKAQQQRVLHETHSGGVCLNDTLLHVAQDDIPFGGVGPSGMGHYHGHEGFLTFSKAKGVFSKPRFNAARMIYPPYGKSIQKLV</Hsp_hseq>
+      <Hsp_midline>R+  L  LRD L + +  +I A   DF  + A E  L E++P L  I +A K ++KWM+P      +      + V  +P GV  +I PWNYPL L++GPL  ALAAGN V+IK SE TP T +++ +++A  FP D V+V+ G+  V      LPFDH+ FTG+ +VGK VM AAA+NL  VTLELGGKSP +V  +  +K AA  I +GK  N GQTC+APD+V V S       +Q+ + +Q    R+            DY  I+N R   R+   +DDA+ KGA +    A +  Q  +  TL+ NVS+DM + +EE+FGP+LP+I Y+ ++  +  +N  P+PLALY F  DK+  + ++ +T SG V +N T++H    ++PFGGV  SG+G  HG  GF +FS  K V  + R +   +++PPY   +++L+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>sp|P30838.3|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase 3A1; AltName: Full=Aldehyde dehydrogenase 3; AltName: Full=Aldehyde dehydrogenase family 3 member A1; AltName: Full=Aldehyde dehydrogenase type III; Short=ALDHIII [Homo sapiens]</Hit_def>
+  <Hit_accession>P30838</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>336.65</Hsp_bit-score>
+      <Hsp_score>862</Hsp_score>
+      <Hsp_evalue>4.13512e-110</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>467</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>445</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>178</Hsp_identity>
+      <Hsp_positive>264</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>455</Hsp_align-len>
+      <Hsp_qseq>IDSVFSALQRAQLARRASFT--LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDKV-----LMEDRHSLIHLLFPP</Hsp_qseq>
+      <Hsp_hseq>MSKISEAVKRARAAFSSGRTRPLQFRIQQLEALQRLIQEQEQELVGALAADLHKNEWNAYYEEVVYVLEEIEYMIQKLPEWAADEPVEKTPQTQQDELYIHSEPLGVVLVIGTWNYPFNLTIQPMVGAIAAGNSVVLKPSELSENMASLLATIIPQYLDKDLYPVINGGVPETTELLKERFDHILYTGSTGVGKIIMTAAAKHLTPVTLELGGKSPCYVDKNCDLDVACRRIAWGKFMNSGQTCVAPDYILCDPSIQNQIVEKLKKSLKEFYG---EDAKKSRDYGRIISARHFQRVMGLIE-----GQKVAYGGTGDAATRYIAPTILTDVDPQSPVMQEEIFGPVLPIVCVRSLEEAIQFINQREKPLALYMFSSNDKVIKKMIAETSSGGVAANDVIVHITLHSLPFGGVGNSGMGSYHGKKSFETFSHRRSCLVRPLMNDEG--LKVRYPP</Hsp_hseq>
+      <Hsp_midline>+  +  A++RA+ A  +  T  L  RI QL  L+  ++  E  ++ A AAD  K        E++ VL+EI +  + L +W   +    +      + ++  EP GV L+I  WNYP NL + P+V A+AAGNSV++KPSE++ + + ++A I+ +    DL  VI G    + +LL   FDHI +TGS  VGK++M AAAK+L  VTLELGGKSP  V  N ++  A R I WGKF N+GQTC+APD++    +I  Q  + L+K +   YG   E  K + DY RI++ RHFQR+  LI+     G K+  GG  D    +IAPT++T+V     + +EE+FGP+LPI+    ++  I+ IN   KPLALY+F  +    K ++ +TSSG V  N  +VH    +LPFGGV +SG+G+ HG+  F +FSH +      LM D    + + +PP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>sp|Q9A777.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable coniferyl aldehyde dehydrogenase; Short=CALDH [Caulobacter vibrioides CB15]</Hit_def>
+  <Hit_accession>Q9A777</Hit_accession>
+  <Hit_len>485</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>337.035</Hsp_bit-score>
+      <Hsp_score>863</Hsp_score>
+      <Hsp_evalue>7.79614e-110</Hsp_evalue>
+      <Hsp_query-from>28</Hsp_query-from>
+      <Hsp_query-to>481</Hsp_query-to>
+      <Hsp_hit-from>23</Hsp_hit-from>
+      <Hsp_hit-to>484</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>179</Hsp_identity>
+      <Hsp_positive>267</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>466</Hsp_align-len>
+      <Hsp_qseq>QRAQLARRASFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPE-VKLTELLPVLQEIRHAKKHLRKWMRP---KWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTD-----QNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDKVLMEDRHSLIHLLF---PPYTGWVRQLINAAVR</Hsp_qseq>
+      <Hsp_hseq>QKAAHLRDGPPSAEKRIQWLNRCIDLLVGHQAEIAKAVNQDFGSRSPEATSLTDVAGSIGPLKHAREHLTKWMKPEKHKTTPAILGLFGAKATVQWQPKGVVGVISPWNFPVNLTFAPLAGVFAAGNRAMIKPSEFTPATSDLLKAMFAKAFNEEEVAVFVGGPEVGQAFSGLAFDHLVFTGATSVAKHVMRAAAENLVPVTLELGGKSPVILSRGADMATAAARVMNGKTLNAGQICLAPDYVLAPQEDVEAFVKEAQAAVSR-YFPTI---KDNPDYTAVVAQRHYDRVKGYVDDARAKGARVIEINPAGEDLSQQEHRKIPPTLILDPTDDMKVMQEEIFGPVLPVKGYKTVDEAVDYVNAHDRPLALYWFGTDEAEKDRVLERTTSGGVTVNDVIFHVAQENLPFGGIGPAGMGAYHGYDGFREFSHRKAVFQQLKKDIAPMLGLRPPYGEGIRKYLAGQIK</Hsp_hseq>
+      <Hsp_midline>Q+A   R    + + RI  LN+  D L  H++ I  A   DF   +PE   LT++   +  ++HA++HL KWM+P   K  PA +G+ G K+ V+ +PKGV  +I+PWN+P+NL   PL    AAGN  +IKPSE TP TS ++  + A+ F  + V+V  G   V Q    L FDH+ FTG+ +V K VM AAA+NL  VTLELGGKSP ++   A++  AA  ++ GK  N GQ C+APD+V         F +  Q  + R Y  T+   K   DY  +V +RH+ R+   +DDA++KGA++ E      D        I PTLI + ++DM + +EE+FGP+LP+  Y  +D  ++ +N + +PLALY F  D++    ++E+T+SG V +N  + H    NLPFGG+  +G+GA HG  GFR FSH K + +     I  +    PPY   +R+ +   ++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>sp|P30907.3|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase 3A1; AltName: Full=Aldehyde dehydrogenase 3; AltName: Full=Aldehyde dehydrogenase family 3 member A1; AltName: Full=Corneal 15.8 kDa protein; AltName: Full=Corneal protein 54; Short=bCP54; AltName: Full=Transparentin [Bos taurus]</Hit_def>
+  <Hit_accession>P30907</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>335.109</Hsp_bit-score>
+      <Hsp_score>858</Hsp_score>
+      <Hsp_evalue>1.448e-109</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>451</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>426</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>173</Hsp_identity>
+      <Hsp_positive>259</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>434</Hsp_align-len>
+      <Hsp_qseq>IDSVFSALQRAQLARRASFT--LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK</Hsp_qseq>
+      <Hsp_hseq>MSAISEVVQRARAAFNSGRTRPLQFRVQQLEGLRRLIREREKDLVGALAADLHKNEWTAYYEEIVYVLEEIDYMIRKLPEWAADEPVEKTPHTQQDEAYIHSEPLGVVLIIGSWNYPFNLTIQPMVGAIAAGNAVVLKPSELSENTASLLATILPQYLDQDLYPVINGGVAETTEVLKERFDHILFTGSTGVGRVVMMAAAKHLTPVTLELGGKNPCYVDKDCDLDIACRRIAWGKFMNSGQTCVAPDYILCDPSIQSQVVEKLKKSLKEFYG---EDAKKSRDYGRIINSRHFQRVMGLLE-----GQKVTYGGTGDATTRYIAPTILTDVDPESPVMQEEVFGPVLPIMCVRSLEEAIQFITQREKPLALYVFSPNDKVIKKMIAETSSGGVTANDVVVHISVHSLPYGGVGDSGMGSYHGRKSFETFSHRR</Hsp_hseq>
+      <Hsp_midline>+ ++   +QRA+ A  +  T  L  R+ QL  LR  ++  E +++ A AAD  K        E++ VL+EI +  + L +W   +    +      ++++  EP GV LII  WNYP NL + P+V A+AAGN+V++KPSE++ +T+ ++A I+ +    DL  VI G  A + ++L   FDHI FTGS  VG+VVM AAAK+L  VTLELGGK+P  V  + ++  A R I WGKF N+GQTC+APD++    +I +Q  + L+K +   YG   E  K + DY RI+N RHFQR+  L++     G K+  GG  D    +IAPT++T+V  +  + +EE+FGP+LPI+    ++  I+ I    KPLALY+F  +    K ++ +TSSG V  N  VVH    +LP+GGV  SG+G+ HG   F +FSH +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>sp|Q8VXQ2.1|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase; AltName: Full=Cp-ALDH [Craterostigma plantagineum]</Hit_def>
+  <Hit_accession>Q8VXQ2</Hit_accession>
+  <Hit_len>479</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>336.265</Hsp_bit-score>
+      <Hsp_score>861</Hsp_score>
+      <Hsp_evalue>1.55794e-109</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>481</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>464</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>179</Hsp_identity>
+      <Hsp_positive>263</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>464</Hsp_align-len>
+      <Hsp_qseq>DSVFSALQRAQLARRASFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIV-WGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKT-LEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK-VLMEDRHSLIHLLFPPYTGWVRQLINAAVR</Hsp_qseq>
+      <Hsp_hseq>EGVVDGLRRTYISGKTK-SYEWRVSQLKALLKITTHHDKEVVEALRADLKKPEHEAYVHEIFMVSNACKSALKELHQWMKPQKVKTSLATYPSSAEIVSEPLGVVLVITAWNYPFLLALDPMIGAIAAGNCVVLKPSEIAPATSALLAKLLNQYVDTSAIRVVEGAVPEMQALLDQRWDKIFYTGSSKVGQIVLSSAAKHLTPVVLELGGKCPTVVDANIDLKVAARRIISWKWSGNSGQTCISPDYIITTEENAPKLVDAIKCELESFYGKDPLKSQ----DMSSIINERQFERMTGLLDDKKVSD-KIVYGGQSDKSNLKIAPTILLDVSEDSSVMSEEIFGPLLPIITVGKIEECYKIIASKPKPLAAYLFTNDKKRTEEFVSNVSAGGITINDIALHFLEPRLPFGGVGESGMGSYHGKFSFDAFSHKKSVLKRSFGGEVAARYPPYAPWKLHFMEAILQ</Hsp_hseq>
+      <Hsp_midline>+ V   L+R  ++ +   + + R++QL  L      H+  ++ A  AD KKP  E  + E+  V    + A K L +WM+P+    S+    + + +  EP GV L+I  WNYP  LAL P++ A+AAGN V++KPSE+ P TS ++A ++ +      + V+EG     Q LL   +D IF+TGS  VG++V+ +AAK+L  V LELGGK PTVV  N ++K AAR I+ W    N+GQTCI+PD++      A +   A++ E+   YGK  L++Q    D   I+N R F+R++ L+DD K    KI  GG  D     IAPT++ +VS D  +  EE+FGP+LPII    I+   + I   PKPLA Y+F  DK   +  V   S+G + IN   +HFL P LPFGGV  SG+G+ HG++ F +FSH K VL       +   +PPY  W    + A ++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>sp|P47740.2|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase family 3 member A2; AltName: Full=Aldehyde dehydrogenase 3; AltName: Full=Fatty aldehyde dehydrogenase [Mus musculus]</Hit_def>
+  <Hit_accession>P47740</Hit_accession>
+  <Hit_len>484</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>332.798</Hsp_bit-score>
+      <Hsp_score>852</Hsp_score>
+      <Hsp_evalue>4.05274e-108</Hsp_evalue>
+      <Hsp_query-from>27</Hsp_query-from>
+      <Hsp_query-to>451</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>423</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>176</Hsp_identity>
+      <Hsp_positive>267</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>431</Hsp_align-len>
+      <Hsp_qseq>LQRAQLARRASFT------LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK</Hsp_qseq>
+      <Hsp_hseq>MERQVLRLRQAFRSGRSRPLRFRLQQLEALRRMVQEREKEILAAIAADLSKSELNAYSHEVITILGEIDFMLGNLPELASARPAKKNLLTMMDEAYVQPEPLGVVLIIGAWNYPFVLTMQPLVGAIAAGNAAIVKPSELSENTAKILAELLPQYLDQDLYAIVNGGIPETTELLKQRFDHILYTGNTAVGKIVMEAAAKHLTPVTLELGGKSPCYIDRDCDLDVACRRIAWGKYMNCGQTCIAPDYILCEASLQNQIVQKIKETVKDFYGENI---KASPDYERIINLRHFKRLQSLL-----KGQKIAFGGEMDEATRYLAPTILTDVDPNSKVMQEEIFGPILPIVSVKNVDEAINFINDREKPLALYVFSRNNKLIKRVIDETSSGGVTGNDVIMHFTVNSLPFGGVGASGMGAYHGKYSFDTFSHQR</Hsp_hseq>
+      <Hsp_midline>++R  L  R +F       L  R+ QL  LR  ++  E  I+AA AAD  K        E++ +L EI     +L +    + A  ++  +  +++V+PEP GV LII  WNYP  L + PLV A+AAGN+ I+KPSE++ +T+K++A ++ +    DL +++ G    + +LL   FDHI +TG+ AVGK+VMEAAAK+L  VTLELGGKSP  +  + ++  A R I WGK+ N GQTCIAPD++   +++  Q  Q +++ +   YG+ +   K++ DY RI+N RHF+R+ +L+     KG KI  GG +D    ++APT++T+V  +  + +EE+FGPILPI+   ++D  I  IND  KPLALY+F  +    K ++++TSSG V  N  ++HF   +LPFGGV  SG+GA HG+Y F +FSH +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>sp|A3RF36.1|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase 3A1; AltName: Full=Aldehyde dehydrogenase family 3 member A1 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>A3RF36</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>331.643</Hsp_bit-score>
+      <Hsp_score>849</Hsp_score>
+      <Hsp_evalue>4.54074e-108</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>449</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>424</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>171</Hsp_identity>
+      <Hsp_positive>253</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>432</Hsp_align-len>
+      <Hsp_qseq>IDSVFSALQRAQLARRASFT--LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSH</Hsp_qseq>
+      <Hsp_hseq>MSKISEVVQRARAAFNSGKTRPLQFRIQQLEALRRMIKEHEKDLAGALTADLHKNEWNAYYEEVVYVLEEIEYMIKKLPEWAADEPVEKTPQTQQDECYIHSEPLGVVLIIGTWNYPFTVTIQPMVGAIAAGNAVVIKPSELSENMANLLATIIPQYLDRDLYPVISGGIPETTELLKERFDHILYTGNTAVGKVIMMAAAKHLTPVTLELGGKNPCYVDKDCDLDIACRRIAWGKFMNSGQTCVAPDYILCDPSIQNQIVEKLKKALKEFYG---EDAKKSRDYGRIINSRHFQRVMGLME-----GQKVAYGGTGDAATRYIAPTILIDVDTQSQVMQEEIFGPVMPIVCVRSLEEAIQFINQREKPLALYVFSLNDKMIKKMIAETSSGGVTANDVIVHVSVHSLPYGGVGNSGMGSYHGKKSFETFSH</Hsp_hseq>
+      <Hsp_midline>+  +   +QRA+ A  +  T  L  RI QL  LR  +K HE ++  A  AD  K        E++ VL+EI +  K L +W   +    +      + ++  EP GV LII  WNYP  + + P+V A+AAGN+V+IKPSE++ + + ++A I+ +    DL  VI G    + +LL   FDHI +TG+ AVGKV+M AAAK+L  VTLELGGK+P  V  + ++  A R I WGKF N+GQTC+APD++    +I  Q  + L+K +   YG   E  K + DY RI+N RHFQR+  L++     G K+  GG  D    +IAPT++ +V     + +EE+FGP++PI+    ++  I+ IN   KPLALY+F  +    K ++ +TSSG V  N  +VH    +LP+GGV +SG+G+ HG+  F +FSH</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>sp|P11883.3|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase 3A1; AltName: Full=Aldehyde dehydrogenase family 3 member A1; AltName: Full=Class 3 aldehyde dehydrogenase; Short=ALDH-3; AltName: Full=HTC-ALDH; AltName: Full=Tumor-associated aldehyde dehydrogenase [Rattus norvegicus]</Hit_def>
+  <Hit_accession>P11883</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>329.331</Hsp_bit-score>
+      <Hsp_score>843</Hsp_score>
+      <Hsp_evalue>3.38316e-107</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>454</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>429</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>172</Hsp_identity>
+      <Hsp_positive>254</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>437</Hsp_align-len>
+      <Hsp_qseq>IDSVFSALQRAQLARRASFT--LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDKVLM</Hsp_qseq>
+      <Hsp_hseq>MSSISDTVKRAREAFNSGKTRSLQFRIQQLEALQRMINENLKSISGALASDLGKNEWTSYYEEVAHVLEELDTTIKELPDWAEDEPVAKTRQTQQDDLYIHSEPLGVVLVIGAWNYPFNLTIQPMVGAVAAGNAVILKPSEVSGHMADLLATLIPQYMDQNLYLVVKGGVPETTELLKERFDHIMYTGSTAVGKIVMAAAAKHLTPVTLELGGKSPCYVDKDCDLDVACRRIAWGKFMNSGQTCVAPDYILCDPSIQNQIVEKLKKSLKDFYG---EDAKQSRDYGRIINDRHFQRVKGLIDN-----QKVAHGGTWDQSSRYIAPTILVDVDPQSPVMQEEIFGPVMPIVCVRSLEEAIQFINQREKPLALYVFSNNEKVIKKMIAETSSGGVTANDVIVHITVPTLPFGGVGNSGMGAYHGKKSFETFSHRRSCL</Hsp_hseq>
+      <Hsp_midline>+ S+   ++RA+ A  +  T  L  RI QL  L+  +  +  +I  A A+D  K        E+  VL+E+    K L  W   +    +        ++  EP GV L+I  WNYP NL + P+V A+AAGN+VI+KPSE++ H + ++A ++ +    +L  V++G    + +LL   FDHI +TGS AVGK+VM AAAK+L  VTLELGGKSP  V  + ++  A R I WGKF N+GQTC+APD++    +I  Q  + L+K +   YG   E  K + DY RI+N RHFQR+  LID+      K+  GG  D    +IAPT++ +V     + +EE+FGP++PI+    ++  I+ IN   KPLALY+F  ++   K ++ +TSSG V  N  +VH   P LPFGGV +SG+GA HG+  F +FSH +  +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>sp|P30839.1|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase family 3 member A2; AltName: Full=Aldehyde dehydrogenase 4; AltName: Full=Fatty aldehyde dehydrogenase; AltName: Full=Microsomal aldehyde dehydrogenase; Short=msALDH [Rattus norvegicus]</Hit_def>
+  <Hit_accession>P30839</Hit_accession>
+  <Hit_len>484</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>328.561</Hsp_bit-score>
+      <Hsp_score>841</Hsp_score>
+      <Hsp_evalue>1.80417e-106</Hsp_evalue>
+      <Hsp_query-from>27</Hsp_query-from>
+      <Hsp_query-to>451</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>423</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>178</Hsp_identity>
+      <Hsp_positive>264</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>427</Hsp_align-len>
+      <Hsp_qseq>LQRAQLARRA--SFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK</Hsp_qseq>
+      <Hsp_hseq>VQRLRQTFRSGRSRPLRFRLQQLEALRRMVQEREKDILAAIAADLSKSELNAYSHEVITILGEIDFMLGNLPELASARPAKKNLLTMMDEAYVQPEPLGVVLIIGAWNYPFVLTLQPLVGAIAAGNAAIVKPSELSENTAKILAELLPQYLDQDLYMIVNGGVEETTELLRQRFDHILYTGNTAVGKIVMEAAAKHLTPVTLELGGKSPCYIDRDCDLDVACRRITWGKYMNCGQTCIAPDYILCEASSQDQIVQKIKDTVKDFYGENV---KASPDYERIINLRHFKRIKSLLE-----GQKIAFGGETDEATRYIAPTILTDVDPNSKVMQEEIFGPILPIVSVKNVEEAINFINDREKPLALYIFSHNNKLIKRVIDETSSGGVTGNDVIMHFTVNSLPFGGVGASGMGAYHGKYSFDTFSHQR</Hsp_hseq>
+      <Hsp_midline>+QR +   R+  S  L  R+ QL  LR  ++  E +I+AA AAD  K        E++ +L EI     +L +    + A  ++  +  +++V+PEP GV LII  WNYP  L L PLV A+AAGN+ I+KPSE++ +T+K++A ++ +    DL  ++ G    + +LL   FDHI +TG+ AVGK+VMEAAAK+L  VTLELGGKSP  +  + ++  A R I WGK+ N GQTCIAPD++   ++   Q  Q ++  +   YG+ +   K++ DY RI+N RHF+RI +L++     G KI  GG  D    +IAPT++T+V  +  + +EE+FGPILPI+   +++  I  IND  KPLALYIF  +    K ++++TSSG V  N  ++HF   +LPFGGV  SG+GA HG+Y F +FSH +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>sp|P47739.2|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase 3A1; AltName: Full=Aldehyde dehydrogenase 4; AltName: Full=Aldehyde dehydrogenase family 3 member A1; AltName: Full=Dioxin-inducible aldehyde dehydrogenase 3 [Mus musculus]</Hit_def>
+  <Hit_accession>P47739</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>327.02</Hsp_bit-score>
+      <Hsp_score>837</Hsp_score>
+      <Hsp_evalue>2.60233e-106</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>454</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>429</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>172</Hsp_identity>
+      <Hsp_positive>252</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>437</Hsp_align-len>
+      <Hsp_qseq>IDSVFSALQRAQLARRASFT--LDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDKVLM</Hsp_qseq>
+      <Hsp_hseq>MSNISSIVNRARDAFNSGKTRPLQFRVEQLEALQRMINENLKGISKALASNLRKNEWTSYYEEVAHVLDEIDFTIKGLSDWAEDEPVAKTRQTQEDDLYIHSEPLGVVLVIGAWNYPFNLTIQPMVGAIAAGNAVVLKPSEVSDHMADLLSTLIPQYMDKDLYPVIKGGVPETTELLKEKFDHIMYTGSTAVGKIVMAAAAKHLTPVTLELGGKSPCYVDKDCDLDVACRRIAWGKFMNSGQTCVAPDYILCDPSIQNEIVEKLKKSLKDFYG---EDAKQSHDYGRIINDRHFQRVINLID-----SKKVAHGGTWDQPSRYIAPTILVDVDPQSPVMQEEIFGPVMPIVCVRSLDEAIKFINQREKPLALYVFSNNDKVIKKMIAETSSGGVTANDVIVHITVPTLPFGGVGNSGMGAYHGKKSFETFSHRRSCL</Hsp_hseq>
+      <Hsp_midline>+ ++ S + RA+ A  +  T  L  R+ QL  L+  +  +   I  A A++ +K        E+  VL EI    K L  W   +    +        ++  EP GV L+I  WNYP NL + P+V A+AAGN+V++KPSE++ H + +++ ++ +    DL  VI+G    + +LL   FDHI +TGS AVGK+VM AAAK+L  VTLELGGKSP  V  + ++  A R I WGKF N+GQTC+APD++    +I  +  + L+K +   YG   E  K + DY RI+N RHFQR+ NLID       K+  GG  D    +IAPT++ +V     + +EE+FGP++PI+    +D  I+ IN   KPLALY+F  +    K ++ +TSSG V  N  +VH   P LPFGGV +SG+GA HG+  F +FSH +  +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>sp|E9Q3E1.1|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase family 3 member B2; Short=Aldh3B2; AltName: Full=Aldehyde dehydrogenase 8; AltName: Full=Long-chain fatty aldehyde dehydrogenase; Flags: Precursor [Mus musculus]</Hit_def>
+  <Hit_accession>E9Q3E1</Hit_accession>
+  <Hit_len>479</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>327.791</Hsp_bit-score>
+      <Hsp_score>839</Hsp_score>
+      <Hsp_evalue>2.96542e-106</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>480</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>471</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>179</Hsp_identity>
+      <Hsp_positive>277</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>479</Hsp_align-len>
+      <Hsp_qseq>AEVGATNAPTADTIDSVFSALQRAQLARRASFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLG--TKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDKVLM---EDRHSLIHLLFPPYTGWVRQLINAAV</Hsp_qseq>
+      <Hsp_hseq>AETGSEPSQGAGPSEATLHSLREAFNAGRTRPT-EFRTAQLRSLGRFLQENKELLQDALAKDVGKSGFESDMSEIILCENEVDLALKNLQTWMKDE--PVSTNLLTKLSSAFIRKEPFGLVLIIAPWNYPVNLMIIPLVGAIAAGNCVVLKPSEISKNTEKVLAELLPQYLDQSCFAVMLGGPEETRQLLEHKFDYIFFTGSPRVGKIVMTAAAKHLTPITLELGGKNPCYVDDNCDPQTVANRVAWFRYFNAGQTCVAPDYILCSQEMQERLVPALQNSITRFYG---DNPQTSPNLGRIINQKHFKRLQGLLG-----CGRVAIGGQSDEGERYIAPTVLVDVQETEPVMQEEIFGPILPLVTVRSLDEAIEFINRREKPLALYAFSNNNQVVNQMLERTSSGGFGGNDGFLYLTLPALPLGGVGNSGMGRYHGKFSFDTFSHHRACLLRSPGMEKLNDLRYPPYGPWNQQLISWAI</Hsp_hseq>
+      <Hsp_midline>AE G+  +  A   ++   +L+ A  A R   T + R AQL  L   L+ ++  +  A A D  K   E  ++E++    E+  A K+L+ WM+ +  P S  +L   + + +R EP G+ LIIAPWNYP+NL + PLV A+AAGN V++KPSE++ +T KV+A ++ +       +V+ G    +++LL   FD+IFFTGSP VGK+VM AAAK+L  +TLELGGK+P  V  N + +  A  + W ++ N GQTC+APD++     +  +   ALQ  I R YG   +  +++ +  RI+N++HF+R+  L+        ++  GG  D  + +IAPT++ +V     + +EE+FGPILP++    +D  IE IN   KPLALY F  +      ++E+TSSG  G N   ++   P LP GGV +SG+G  HG++ F +FSH +  +        L  L +PPY  W +QLI+ A+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>sp|Q70DU8.2|</Hit_id>
+  <Hit_def>RecName: Full=Aldehyde dehydrogenase family 3 member H1; Short=AtALDH4; Short=Ath-ALDH4 [Arabidopsis thaliana]</Hit_def>
+  <Hit_accession>Q70DU8</Hit_accession>
+  <Hit_len>484</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>318.161</Hsp_bit-score>
+      <Hsp_score>814</Hsp_score>
+      <Hsp_evalue>1.53745e-102</Hsp_evalue>
+      <Hsp_query-from>43</Hsp_query-from>
+      <Hsp_query-to>480</Hsp_query-to>
+      <Hsp_hit-from>34</Hsp_hit-from>
+      <Hsp_hit-to>469</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>169</Hsp_identity>
+      <Hsp_positive>253</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>441</Hsp_align-len>
+      <Hsp_qseq>RIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFA-NNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKT-LEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDK-VLMEDRHSLIHLLFPPYTGWVRQLINAAV</Hsp_qseq>
+      <Hsp_hseq>RVTQLKKLMIICDNHEPEIVAALRDDLGKPELESSVYEVSLLRNSIKLALKQLKNWMAPEKAKTSLTTFPASAEIVSEPLGVVLVISAWNYPFLLSIDPVIGAISAGNAVVLKPSELAPASSALLTKLLEQYLDPSAVRVVEGAVTETSALLEQKWDKIFYTGSSKIGRVIMAAAAKHLTPVVLELGGKSPVVVDSDTDLKVTVRRIIVGKWGCNNGQACVSPDYILTTKEYAPKLIDAMKLELEKFYGKNPIESK----DMSRIVNSNHFDRLSKLLDE-KEVSDKIVYGGEKDRENLKIAPTILLDVPLDSLIMSEEIFGPLLPILTLNNLEESFDVIRSRPKPLAAYLFTHNKKLKERFAATVSAGGIVVNDIAVHLALHTLPFGGVGESGMGAYHGKFSFDAFSHKKAVLYRSLFGDSAVRYPPYSRGKLRLLKALV</Hsp_hseq>
+      <Hsp_midline>R+ QL KL      HE  I+AA   D  KP  E  + E+  +   I+ A K L+ WM P+ A  S+      + +  EP GV L+I+ WNYP  L++ P++ A++AGN+V++KPSE+ P +S ++  ++ +   P  V V+EG    +  LL   +D IF+TGS  +G+V+M AAAK+L  V LELGGKSP VV  + ++K   R I+ GK+  NNGQ C++PD++      A +   A++ E+ + YGK  +E++    D  RIVN  HF R+S L+D+ K    KI  GG  D +   IAPT++ +V  D  I  EE+FGP+LPI+  ++++   + I   PKPLA Y+F  +K   +      S+G + +N   VH     LPFGGV  SG+GA HG++ F +FSH K VL         + +PPY+    +L+ A V</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
