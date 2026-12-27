@@ -150,7 +150,7 @@ def extrair_gene(cod_NCBI, gene_id, gb_dir=".", output_dir="."):
                     description=f"locus_tag={locus_tag} record={genome.id}",
                 )
 
-                fasta_path = os.path.join(output_dir, f"{gene_id}_gene.fasta")
+                fasta_path = os.path.join(output_dir, f"{gene_id}.fasta")
                 with open(fasta_path, "w", encoding="utf-8") as output:
                     SeqIO.write(record, output, "fasta")
 
@@ -215,7 +215,7 @@ def extrair_cds(cod_NCBI, gene_id, gb_dir=".", output_dir="."):
                         id=protein_id if protein_id else str(gene_id),
                         description=product,
                     )
-                    fasta_path = os.path.join(output_dir, f"{gene_id}_protein.fasta")
+                    fasta_path = os.path.join(output_dir, f"{gene_id}_translated.fasta")
                     with open(fasta_path, "w", encoding="utf-8") as output:
                         SeqIO.write(record, output, "fasta")
 
