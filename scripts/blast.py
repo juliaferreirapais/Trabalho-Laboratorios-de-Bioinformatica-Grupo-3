@@ -121,3 +121,22 @@ def get_top_hits(blast_record, top_n=10):
         top_hits.append(hit_data)
 
     return top_hits
+
+def mostrar_hits(blast_record, top_n=10, e_max=1e-5, cov_min=70, ident_min=30):
+    hits = get_top_hits(blast_record, top_n=top_n)
+    tamanho = blast_record.query_length
+    validos = 0
+
+    for h in hits:
+        hsp = h["hsps"][0]
+        ident = (hsp["identities"] / hsp["align_length"]) * 100
+        cov = ((hsp["query_end"] - hsp["query_start"] + 1) / tamanho) * 100
+        e_val = hsp["e_value"]
+
+        if e_val <= e_max and cov >= cov_min and ident >= ident_min:
+            validos += 1
+
+        print(f"#{h['hit_number']} | {h['accession']} | E={e_val:.2e} | Ident={ident:.1f}% | Cov={cov:.1f}% | {h['definition'][:60]}")
+
+    print("\nHomologia significativa?", "SIM" if validos > 0 else "NÃO", f"({validos} hits)")
+    return validos
