@@ -32,6 +32,8 @@ def msa_from_blastp_xml(
         blast_record = NCBIXML.read(f)
 
     # Tenta extrair o número/ID da query a partir do nome do ficheiro XML
+    # Mudei o padrão, porque o antigo (\d+) só aceitava números
+    # e não funcionava com o meu "CAL18155_1".
     match = re.search(r"blast_result_(.+?)_blastp", xml_file)
     query_number = match.group(1) if match else "unknown"
 
@@ -47,8 +49,9 @@ def msa_from_blastp_xml(
     print(f" - {query.description}")
 
     if not blast_record.alignments:
-        print("O XML não contém alinhamentos BLASTp.")
-        return None
+        # Passei a lançar um erro claro, porque com "return None" eu só recebia
+        # depois um TypeError difícil de perceber.
+        raise ValueError("O XML não contém alinhamentos BLASTp.")
 
     # Vai buscar a sequência completa de cada hit ao NCBI
     for aln in blast_record.alignments[:n_hits]:
@@ -93,25 +96,32 @@ def run_mafft(
     e guarda o resultado em FASTA. Se o ficheiro já existir em cache, não repete o alinhamento.
     """
 
-    if os.path.exists(output_fasta):
+    # Verifico o tamanho e a data, porque se o MAFFT falhasse ficava um
+    # ficheiro vazio que eu acabava por reutilizar.
+    if (os.path.exists(output_fasta) and os.path.getsize(output_fasta) > 0
+            and os.path.getmtime(output_fasta) >= os.path.getmtime(input_fasta)):
         print(f"\nA carregar MSA em cache: {output_fasta}")
         return output_fasta
 
     print("\nA correr MAFFT...")
 
-    with open(output_fasta, "w") as out:
+    # Escrevo primeiro num ficheiro temporário, para uma falha não me deixar
+    # uma cache inválida. Também deixei de esconder o stderr, para ver os erros do MAFFT.
+    temporario = output_fasta + ".tmp"
+    with open(temporario, "w") as out:
         subprocess.run(
             [mafft_path, "--auto", input_fasta],
             stdout=out,
-            stderr=subprocess.DEVNULL,
             check=True
         )
+    # Só dou o nome final ao ficheiro depois de o MAFFT terminar sem erros.
+    os.replace(temporario, output_fasta)
 
     print(f"MSA concluído: {output_fasta}")
     return output_fasta
 
 
-def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict, output_png: str= "phylo.png"):
+def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict):
     """
     Constrói e apresenta graficamente uma árvore filogenética a partir do alinhamento múltiplo.
     Calcula a matriz de distâncias com base na identidade entre aminoácidos.
@@ -147,10 +157,7 @@ def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict, output_png: str= "
 
     plt.subplots_adjust(left=0.05, right=0.72)
 
-    plt.savefig(output_png, dpi=300, bbox_inches="tight")
-    print(f"Árvore guardada em: {output_png}")
     plt.show()
-
 
     return tree
 
@@ -174,3 +181,4 @@ if __name__ == "__main__":
     aligned = run_mafft(fasta_hits, mafft_path)
 
     tree = phylo_tree_prot(aligned, id_to_organism)
+
