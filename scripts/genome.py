@@ -6,14 +6,21 @@ from Bio.SeqRecord import SeqRecord
 
 
 def _match_gene_id(qualifiers, gene_id):
-    """Verifica se o gene_id (com ou sem prefixo 'GeneID:') consta em db_xref."""
+    """Verifica se o gene_id consta em db_xref, locus_tag ou old_locus_tag."""
     gene_id_str = str(gene_id).strip()
     db_xrefs = qualifiers.get("db_xref", [])
-    return any(
-        ref == gene_id_str
-        or ref == f"GeneID:{gene_id_str}"
-        or ref.endswith(f":{gene_id_str}")
-        for ref in db_xrefs
+    locus_tags = qualifiers.get("locus_tag", [])
+    old_locus_tags = qualifiers.get("old_locus_tag", [])
+
+    return (
+        gene_id_str in locus_tags
+        or gene_id_str in old_locus_tags
+        or any(
+            ref == gene_id_str
+            or ref == f"GeneID:{gene_id_str}"
+            or ref.endswith(f":{gene_id_str}")
+            for ref in db_xrefs
+        )
     )
 
 
