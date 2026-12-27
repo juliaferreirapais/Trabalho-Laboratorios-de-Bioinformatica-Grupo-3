@@ -90,7 +90,7 @@ def distancia_residuos(ficheiro, cadeia, posicao1, posicao2):
     try:
         atomo1 = estrutura[0][cadeia][posicao1]["CA"]
         atomo2 = estrutura[0][cadeia][posicao2]["CA"]
-        except KeyError:
+    except KeyError:
         print(f"Resíduo ou átomo CA em falta: {posicao1} / {posicao2} na cadeia {cadeia}")
         return None
     return float(atomo1 - atomo2)
