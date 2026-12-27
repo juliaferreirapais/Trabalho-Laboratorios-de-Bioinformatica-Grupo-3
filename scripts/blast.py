@@ -5,6 +5,8 @@ from Bio.Blast import NCBIWWW, NCBIXML
 from io import StringIO
 import os
 import re
+# Acrescentei este import, porque uso hashlib mais abaixo e dava NameError.
+import hashlib
 
 def run_blast(input_data, program, database, hitlist_size=500, e_value=10.0, low_complexity_filter=False, save_xml=True, entrez_query=None):
     """
@@ -38,13 +40,15 @@ def run_blast(input_data, program, database, hitlist_size=500, e_value=10.0, low
     else:
         raise TypeError("input_data inválido")
 
-# Um FASTA vazio não tem nenhuma sequência para pesquisar.
-if not seq_records:
-    raise ValueError("O ficheiro FASTA está vazio.")
+    # Voltei a indentar este bloco e o ciclo "for" para dentro da função,
+    # porque a indentação errada impedia o Python de importar o ficheiro.
+    # Um FASTA vazio não tem nenhuma sequência para pesquisar.
+    if not seq_records:
+        raise ValueError("O ficheiro FASTA está vazio.")
 
     resultados = {}
 
-   for i, seq in enumerate(seq_records, start=1):
+    for i, seq in enumerate(seq_records, start=1):
         seq_str = str(seq.seq)
         if not seq_str.strip():
             raise ValueError(f"O registo {seq.id} não tem sequência.")
