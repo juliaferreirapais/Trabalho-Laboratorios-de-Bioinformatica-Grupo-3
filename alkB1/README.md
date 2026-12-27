@@ -5,7 +5,7 @@ O gene alkB1 codifica uma enzima que transforma certos alcanos em álcoois. Esta
 # Como identificámos o gene?
 O genoma de SK2 contém dois genes com funções semelhantes, alkB1 e alkB2. Para os distinguir, usámos o identificador ABO_2707, que corresponde a alkB1.
 
-A sequência extraída tem 1 215 pares de bases e ocupa as posições 3 063 242 a 3 064 456 do cromossoma. O primeiro resultado do [BLASTN](blast_result_ABO_2707_blastn_13c765bff756.xml) coincidiu com toda essa região. A comparação confirmou que extraímos a sequência pretendida.
+A sequência extraída tem 1 215 pares de bases e ocupa as posições 3 063 242 a 3 064 456 do cromossoma. O primeiro resultado do blastn coincidiu com toda essa região. A comparação confirmou que extraímos a sequência pretendida.
 
 # O que revelam os genes vizinhos?
 Junto de alkB1 encontram-se outros genes da mesma via. O gene alkG codifica uma rubredoxina que fornece eletrões à AlkB1. Na etapa seguinte, a AlkJ converte o álcool produzido pela AlkB1 num aldeído. A AlkH transforma depois esse aldeído num ácido gordo.
