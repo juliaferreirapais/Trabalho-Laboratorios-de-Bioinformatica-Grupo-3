@@ -90,6 +90,29 @@ def distancia_residuos(ficheiro, cadeia, posicao1, posicao2):
     try:
         atomo1 = estrutura[0][cadeia][posicao1]["CA"]
         atomo2 = estrutura[0][cadeia][posicao2]["CA"]
+        
+def plddt_baixo(ficheiro, cadeia="A", limite=70):
+    """Devolve os resíduos com pLDDT abaixo do limite."""
+    estrutura = ler_estrutura(ficheiro)
+    return [
+        (res.id[1], res.resname, round(res["CA"].bfactor, 2))
+        for res in estrutura[0][cadeia]
+        if is_aa(res) and res.has_id("CA") and res["CA"].bfactor < limite
+    ]
+
+
+def residuos_proximos(ficheiro, cadeia, posicao, raio=5.0):
+    """Lista os resíduos a menos de `raio` Å do resíduo alvo."""
+    estrutura = ler_estrutura(ficheiro)
+    alvo = estrutura[0][cadeia][posicao]
+    vizinhos = []
+
+    for res in estrutura[0][cadeia]:
+        if is_aa(res) and res.id[1] != posicao:
+            if any(a1 - a2 <= raio for a1 in alvo for a2 in res):
+                vizinhos.append((res.id[1], res.resname))
+
+    return vizinhos
     except KeyError:
         print(f"Resíduo ou átomo CA em falta: {posicao1} / {posicao2} na cadeia {cadeia}")
         return None
