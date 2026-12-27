@@ -179,13 +179,26 @@ def ler_interproscan(ficheiro_tsv):
 
 
 def descarregar_estrutura(accession, pasta="protein_results"):
-    """Descarrega o modelo AlphaFold (v4) e guarda em cache."""
+    """Descarrega o modelo AlphaFold (versão atual, via API) e guarda em cache."""
     pasta = Path(pasta)
     pasta.mkdir(parents=True, exist_ok=True)
-    ficheiro = pasta / f"AF-{accession}-F1-model_v4.pdb"
+    # Deixei de usar o URL fixo "model_v4", porque está desatualizado e o site
+    # já só serve a versão mais recente. Agora pergunto à API qual é.
+    resposta = requests.get(
+        f"https://alphafold.ebi.ac.uk/api/prediction/{accession}", timeout=60)
+    if resposta.status_code != 200:
+        return None
+    # Escolho o modelo do meu accession e uso o URL que a API me dá,
+    # para não ficar preso a um número de versão.
+    url = next((m.get("pdbUrl") for m in resposta.json()
+                if (m.get("modelEntryId") or m.get("entryId")) == f"AF-{accession}-F1"),
+               None)
+    if not url:
+        return None
+    # Tiro o nome do ficheiro do URL, para saber que versão descarreguei.
+    ficheiro = pasta / url.split("/")[-1]
     if ficheiro.exists():
         return str(ficheiro)
-    url = f"https://alphafold.ebi.ac.uk/files/AF-{accession}-F1-model_v4.pdb"
     r = requests.get(url, timeout=60)
     if r.status_code != 200:
         return None
@@ -211,6 +224,10 @@ def analisar_estrutura(accession, pasta="protein_results"):
         "plddt_medio": round(sum(plddt) / len(plddt), 2) if plddt else None,
     }
 
+
+def guardar_resultados(dados, ficheiro):
+    """Guarda um dicionário ou lista de resultados como JSON."""
+    _guardar_json(dados, Path(ficheiro))
 
 def guardar_resultados(dados, ficheiro):
     """Guarda um dicionário ou lista de resultados como JSON."""
