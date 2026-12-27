@@ -2,8 +2,6 @@
 
 **Júlia Pais · Grupo 3 · Laboratórios de Bioinformática · 2026/2027**
 
-[Notebook da análise](../alkB1_pronto.ipynb) · [DNA de *alkB1*](ABO_2707.fasta) · [Tradução de AlkB1](ABO_2707_translated.fasta) · [Análise complementar da proteína](README_proteina.md)
-
 ## 1. Objetivo e resultado principal
 
 O genoma de *Alcanivorax borkumensis* SK2 contém dois genes anotados como hidroxilases de alcanos, *alkB1* e *alkB2*. Como identificar o gene que foi extraído e determinar o seu papel na utilização de hidrocarbonetos pela bactéria?
@@ -207,9 +205,3 @@ Os cálculos de composição em bases, a descrição da vizinhança genómica e 
 3. Van Beilen, J. B. et al. (2004). [Characterization of two alkane hydroxylase genes from the marine hydrocarbonoclastic bacterium Alcanivorax borkumensis](https://doi.org/10.1111/j.1462-2920.2004.00567.x). *Environmental Microbiology*.
 4. UniProtKB/Swiss-Prot. [Q0VKZ3 · ALKB1_ALCBS](https://www.uniprot.org/uniprotkb/Q0VKZ3/entry). Registo analisado na versão 99, sequência na versão 1.
 
-## 11. Créditos
-
-- **Júlia Pais** — análise do gene *alkB1*, execução e teste dos seis módulos com os dados de SK2, revisão de erros, adaptações de compatibilidade e organização dos resultados.
-- **Matilde Gens** — desenvolvimento inicial de `genome.py`, `msa_phylo.py` e `variants_analysis.py`.
-- **Mariana Belo** — desenvolvimento inicial de `blast.py`, `protein_analysis.py` e `structure_analysis.py`.
-- **ChatGPT (OpenAI)** — apoio na identificação de erros e proposta de correções, geração e organização do notebook a partir dos módulos do grupo, conferência dos resultados e redação dos dois documentos Markdown.
