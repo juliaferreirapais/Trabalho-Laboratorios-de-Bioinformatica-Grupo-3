@@ -111,7 +111,7 @@ def run_mafft(
     return output_fasta
 
 
-def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict):
+def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict, output_png: str= "phylo.png):
     """
     Constrói e apresenta graficamente uma árvore filogenética a partir do alinhamento múltiplo.
     Calcula a matriz de distâncias com base na identidade entre aminoácidos.
@@ -147,7 +147,10 @@ def phylo_tree_prot(aligned_fasta: str, id_to_organism: dict):
 
     plt.subplots_adjust(left=0.05, right=0.72)
 
+    plt.savefig(output_png, dpi=300, bbox_inches="tight")
+    print(f"Árvore guardada em: {output_png}")
     plt.show()
+
 
     return tree
 
