@@ -1,0 +1,31 @@
+{
+  "protein_id": "WP_011590018.1",
+  "comprimento_aa": 543,
+  "massa_molecular_Da": 59836.74,
+  "ponto_isoeletrico": 5.21,
+  "indice_instabilidade": 32.56,
+  "GRAVY": -0.108,
+  "aromaticidade": 0.072,
+  "composicao_aa": {
+    "A": 43,
+    "C": 3,
+    "D": 34,
+    "E": 39,
+    "F": 11,
+    "G": 44,
+    "H": 14,
+    "I": 30,
+    "K": 27,
+    "L": 54,
+    "M": 16,
+    "N": 13,
+    "P": 26,
+    "Q": 15,
+    "R": 26,
+    "S": 29,
+    "T": 39,
+    "V": 52,
+    "W": 9,
+    "Y": 19
+  }
+}

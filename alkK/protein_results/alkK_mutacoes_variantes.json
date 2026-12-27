@@ -1,0 +1,158 @@
+{
+  "WP_435786332.1": {
+    "n_mutacoes": 1,
+    "exemplos": [
+      "pos 170: A->V (sub)"
+    ]
+  },
+  "WP_035459718.1": {
+    "n_mutacoes": 1,
+    "exemplos": [
+      "pos 352: G->D (sub)"
+    ]
+  },
+  "WP_062810745.1": {
+    "n_mutacoes": 2,
+    "exemplos": [
+      "pos 352: G->D (sub)",
+      "pos 491: E->D (sub)"
+    ]
+  },
+  "MEQ3635063.1": {
+    "n_mutacoes": 12,
+    "exemplos": [
+      "pos 4: Q->H (sub)",
+      "pos 5: V->L (sub)",
+      "pos 25: A->E (sub)",
+      "pos 43: L->F (sub)",
+      "pos 50: E->D (sub)",
+      "pos 60: A->E (sub)",
+      "pos 227: N->D (sub)",
+      "pos 268: R->Q (sub)",
+      "pos 317: T->M (sub)",
+      "pos 343: L->M (sub)",
+      "pos 352: G->D (sub)",
+      "pos 407: P->Q (sub)"
+    ]
+  },
+  "MEQ3724320.1": {
+    "n_mutacoes": 48,
+    "exemplos": [
+      "pos 4: Q->H (sub)",
+      "pos 5: V->L (sub)",
+      "pos 8: T->P (sub)",
+      "pos 11: D->A (sub)",
+      "pos 25: A->E (sub)",
+      "pos 29: L->R (sub)",
+      "pos 31: S->A (sub)",
+      "pos 43: L->F (sub)",
+      "pos 47: E->D (sub)",
+      "pos 52: I->V (sub)",
+      "pos 58: V->A (sub)",
+      "pos 74: E->D (sub)",
+      "pos 126: S->P (sub)",
+      "pos 127: T->I (sub)",
+      "pos 131: I->L (sub)"
+    ]
+  },
+  "WP_296030708.1": {
+    "n_mutacoes": 52,
+    "exemplos": [
+      "pos 4: Q->H (sub)",
+      "pos 5: V->L (sub)",
+      "pos 8: T->P (sub)",
+      "pos 11: D->A (sub)",
+      "pos 25: A->E (sub)",
+      "pos 29: L->R (sub)",
+      "pos 31: S->A (sub)",
+      "pos 43: L->F (sub)",
+      "pos 47: E->D (sub)",
+      "pos 52: I->V (sub)",
+      "pos 58: V->A (sub)",
+      "pos 74: E->D (sub)",
+      "pos 120: V->I (sub)",
+      "pos 126: S->P (sub)",
+      "pos 127: T->I (sub)"
+    ]
+  },
+  "WP_007150197.1": {
+    "n_mutacoes": 51,
+    "exemplos": [
+      "pos 4: Q->H (sub)",
+      "pos 5: V->L (sub)",
+      "pos 8: T->P (sub)",
+      "pos 11: D->A (sub)",
+      "pos 25: A->E (sub)",
+      "pos 29: L->R (sub)",
+      "pos 31: S->A (sub)",
+      "pos 43: L->F (sub)",
+      "pos 47: E->D (sub)",
+      "pos 52: I->V (sub)",
+      "pos 58: V->A (sub)",
+      "pos 74: E->D (sub)",
+      "pos 126: S->P (sub)",
+      "pos 127: T->I (sub)",
+      "pos 131: I->L (sub)"
+    ]
+  },
+  "WP_290519068.1": {
+    "n_mutacoes": 52,
+    "exemplos": [
+      "pos 4: Q->H (sub)",
+      "pos 5: V->L (sub)",
+      "pos 8: T->P (sub)",
+      "pos 11: D->A (sub)",
+      "pos 25: A->E (sub)",
+      "pos 29: L->R (sub)",
+      "pos 31: S->A (sub)",
+      "pos 43: L->F (sub)",
+      "pos 47: E->D (sub)",
+      "pos 52: I->V (sub)",
+      "pos 58: V->A (sub)",
+      "pos 74: E->D (sub)",
+      "pos 126: S->P (sub)",
+      "pos 127: T->I (sub)",
+      "pos 131: I->L (sub)"
+    ]
+  },
+  "MGB2336347.1": {
+    "n_mutacoes": 51,
+    "exemplos": [
+      "pos 4: Q->H (sub)",
+      "pos 5: V->L (sub)",
+      "pos 8: T->P (sub)",
+      "pos 11: D->A (sub)",
+      "pos 21: N->H (sub)",
+      "pos 25: A->E (sub)",
+      "pos 29: L->R (sub)",
+      "pos 31: S->A (sub)",
+      "pos 43: L->F (sub)",
+      "pos 47: E->D (sub)",
+      "pos 52: I->V (sub)",
+      "pos 58: V->A (sub)",
+      "pos 74: E->D (sub)",
+      "pos 114: E->Q (sub)",
+      "pos 117: A->T (sub)"
+    ]
+  },
+  "WP_063520484.1": {
+    "n_mutacoes": 51,
+    "exemplos": [
+      "pos 4: Q->H (sub)",
+      "pos 5: V->L (sub)",
+      "pos 8: T->P (sub)",
+      "pos 11: D->A (sub)",
+      "pos 21: N->H (sub)",
+      "pos 25: A->E (sub)",
+      "pos 29: L->R (sub)",
+      "pos 31: S->A (sub)",
+      "pos 43: L->F (sub)",
+      "pos 47: E->D (sub)",
+      "pos 52: I->V (sub)",
+      "pos 58: V->A (sub)",
+      "pos 74: E->D (sub)",
+      "pos 114: E->Q (sub)",
+      "pos 126: S->P (sub)"
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "accession": "Q0VKV2",
+  "tipo_entrada": "UniProtKB unreviewed (TrEMBL)",
+  "organismo": {
+    "scientificName": "Alcanivorax borkumensis (strain ATCC 700651 / DSM 11573 / NCIMB 13689 / SK2)",
+    "taxonId": 393595,
+    "evidences": [
+      {
+        "evidenceCode": "ECO:0000313",
+        "source": "EMBL",
+        "id": "CAL18196.1"
+      },
+      {
+        "evidenceCode": "ECO:0000313",
+        "source": "Proteomes",
+        "id": "UP000008871"
+      }
+    ],
+    "lineage": [
+      "Bacteria",
+      "Pseudomonadati",
+      "Pseudomonadota",
+      "Gammaproteobacteria",
+      "Oceanospirillales",
+      "Alcanivoracaceae",
+      "Alcanivorax"
+    ]
+  },
+  "descricao_proteina": {
+    "submissionNames": [
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "EMBL",
+              "id": "CAL18196.1"
+            }
+          ],
+          "value": "Medium-chain-fatty-acid CoA ligase"
+        },
+        "ecNumbers": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "EMBL",
+                "id": "CAL18196.1"
+              }
+            ],
+            "value": "6.2.1.-"
+          }
+        ]
+      }
+    ]
+  },
+  "anotacoes": [],
+  "regioes_e_residuos": [
+    {
+      "type": "Domain",
+      "location": {
+        "start": {
+          "value": 30,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 404,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "AMP-dependent synthetase/ligase",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000259",
+          "source": "Pfam",
+          "id": "PF00501"
+        }
+      ]
+    },
+    {
+      "type": "Domain",
+      "location": {
+        "start": {
+          "value": 455,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 532,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "AMP-binding enzyme C-terminal",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000259",
+          "source": "Pfam",
+          "id": "PF13193"
+        }
+      ]
+    }
+  ],
+  "referencias": [
+    {
+      "database": "RefSeq",
+      "id": "WP_011590018.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NC_008260.1"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "Q0VKV2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0016878",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:acid-thiol ligase activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:UniProtKB-ARBA"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR045851",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "AMP-b_sf"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR025110",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "AMP-bd_C"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR000873",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "AMP-dep_synth/lig_dom"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR042099",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "ANL_N_sf"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR050237",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "ATP-dep_AMP-bd_enzyme"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF00501",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "AMP-binding"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF13193",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "AMP-binding_C"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}

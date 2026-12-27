@@ -1,0 +1,39 @@
+[
+  {
+    "accession": "Q0VKV2",
+    "organismo": "Alcanivorax borkumensis (strain ATCC 700651 / DSM 11573 / NCIMB 13689 / SK2)",
+    "taxon_id": 393595,
+    "tipo_entrada": "UniProtKB unreviewed (TrEMBL)",
+    "reviewed": false,
+    "referencias_ncbi": [
+      {
+        "database": "EMBL",
+        "id": "AM286690",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "CAL18196.1"
+          },
+          {
+            "key": "Status",
+            "value": "-"
+          },
+          {
+            "key": "MoleculeType",
+            "value": "Genomic_DNA"
+          }
+        ]
+      },
+      {
+        "database": "RefSeq",
+        "id": "WP_011590018.1",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "NC_008260.1"
+          }
+        ]
+      }
+    ]
+  }
+]

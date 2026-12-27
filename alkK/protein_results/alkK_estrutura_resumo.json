@@ -1,0 +1,9 @@
+{
+  "disponivel": true,
+  "fonte": "AlphaFoldDB",
+  "caminho": "protein_results/AF-Q0VKV2-F1-model_v6.pdb",
+  "n_cadeias": 1,
+  "n_residuos": 543,
+  "plddt_medio": 92.62,
+  "n_residuos_plddt_menor_70": 12
+}

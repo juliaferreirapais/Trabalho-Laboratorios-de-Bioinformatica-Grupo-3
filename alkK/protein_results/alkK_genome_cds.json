@@ -1,0 +1,32 @@
+{
+  "gene": {
+    "record_id": "NC_008260.1",
+    "molecule_type": "D",
+    "topology": "c",
+    "GeneID": "ABO_RS14045",
+    "locus_tag": "ABO_RS14045",
+    "gene_name": "",
+    "start": 3110973,
+    "end": 3112605,
+    "strand": -1,
+    "db_xref": [],
+    "fasta_path": "./ABO_RS14045.fasta"
+  },
+  "cds": {
+    "record_id": "NC_008260.1",
+    "molecule_type": "D",
+    "topology": "c",
+    "GeneID": "ABO_RS14045",
+    "locus_tag": "ABO_RS14045",
+    "protein_id": "WP_011590018.1",
+    "product": "fatty acid--CoA ligase",
+    "length_aa": 543,
+    "start": 3110973,
+    "end": 3112605,
+    "strand": -1,
+    "EC_number": "",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "transl_table": "11",
+    "fasta_path": "./ABO_RS14045_translated.fasta"
+  }
+}
