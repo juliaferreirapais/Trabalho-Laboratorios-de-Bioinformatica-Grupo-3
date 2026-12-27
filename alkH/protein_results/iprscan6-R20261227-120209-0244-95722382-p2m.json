@@ -1,0 +1,5194 @@
+{
+  "interproscan-version" : "6.0.3.0",
+  "interpro-version" : "111.0",
+  "results" : [
+    {
+      "sequence" : "MKIANLAEVGATNAPTADTIDSVFSALQRAQLARRASFTLDVRIAQLNKLRDSLKRHESNIIAACAADFKKPAPEVKLTELLPVLQEIRHAKKHLRKWMRPKWAPASIGVLGTKSHVRPEPKGVCLIIAPWNYPLNLALGPLVSALAAGNSVIIKPSEMTPHTSKVIANIVAETFPPDLVSVIEGDAAVSQKLLALPFDHIFFTGSPAVGKVVMEAAAKNLCSVTLELGGKSPTVVGPNANIKKAARNIVWGKFANNGQTCIAPDHVFVHSNIAAQFNQALQKEIGRVYGKTLEAQKSTADYCRIVNRRHFQRISNLIDDAKSKGAKIFEGGAIDTDQNFIAPTLITNVSNDMDITREELFGPILPIIEYDDIDSVIEQINDNPKPLALYIFDEDKSFAKHIVEQTSSGAVGINLTVVHFLHPNLPFGGVNHSGIGAAHGEYGFRSFSHDKVLMEDRHSLIHLLFPPYTGWVRQLINAAVRILG",
+      "md5" : "FBEF0A77CA01CE2581DCFC81DE274E12",
+      "matches" : [
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.40.605.10",
+            "name" : null,
+            "description" : "Aldehyde Dehydrogenase; Chain A, domain 1",
+            "type" : "Homologous_superfamily",
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : {
+              "accession" : "IPR016162",
+              "name" : "Ald_DH_N",
+              "description" : "Aldehyde dehydrogenase, N-terminal",
+              "type" : "Homologous_superfamily",
+              "goXRefs" : [ ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798163"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71064"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-380612"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-196757"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Stem Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9938206"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9845614"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-8964539"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-5365859"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-916853"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798695"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-916853"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-916853"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389599"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71384"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-71384"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Luminal Epithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927418"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-70688"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389661"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-916853"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9609523"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70688"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71384"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-8964539"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389661"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798695"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71262"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-9837999"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9845614"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9609523"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71262"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798695"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696273"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9609523"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-389661"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71384"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70688"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-211945"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-211945"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-5365859"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798163"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9837999"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-211945"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9845614"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Myoepithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927432"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9696273"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-8964539"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70688"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798695"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9603798"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-389661"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-8964539"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-211945"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9603798"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-196757"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-70350"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71262"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-5365859"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-916853"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696273"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798163"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9609523"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-6798695"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9845614"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696270"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9845614"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70688"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-380612"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-211945"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-380612"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9603798"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-71384"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389661"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70350"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-211945"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-71064"
+                },
+                {
+                  "name" : "Smooth Muscle Contraction",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-445355"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71384"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-389599"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389599"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71064"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798163"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-XTR-196757"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9837999"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-380612"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70350"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-196757"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-380612"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-9837999"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389599"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-5365859"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-71384"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-70350"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-71064"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9837999"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-6798695"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71064"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-389599"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70350"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-6798163"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-6798163"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9603798"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9845614"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-70895"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70350"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-8964539"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70895"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DME-70895"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71064"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9609523"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Alveolar Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927426"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9837999"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696270"
+                }
+              ]
+            }
+          },
+          "model-ac" : "4qgkA01",
+          "evalue" : 2.4E-164,
+          "score" : 549.1,
+          "source" : "CATH-Gene3D",
+          "locations" : [
+            {
+              "start" : 35,
+              "end" : 451,
+              "representative" : false,
+              "hmmStart" : 7,
+              "hmmEnd" : 415,
+              "hmmLength" : 416,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 2.8E-164,
+              "score" : 548.9,
+              "envelopeStart" : 29,
+              "envelopeEnd" : 452,
+              "location-fragments" : [
+                {
+                  "start" : 35,
+                  "end" : 229,
+                  "dc-status" : "C_TERMINAL_DISC"
+                },
+                {
+                  "start" : 434,
+                  "end" : 451,
+                  "dc-status" : "N_TERMINAL_DISC"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.40.309.10",
+            "name" : null,
+            "description" : "Aldehyde Dehydrogenase; Chain A, domain 2",
+            "type" : "Homologous_superfamily",
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : {
+              "accession" : "IPR016163",
+              "name" : "Ald_DH_C",
+              "description" : "Aldehyde dehydrogenase, C-terminal",
+              "type" : "Homologous_superfamily",
+              "goXRefs" : [ ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798163"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71064"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-380612"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-196757"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Stem Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9938206"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9845614"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-8964539"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-5365859"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-916853"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798695"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-916853"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-916853"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389599"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71384"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-71384"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Luminal Epithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927418"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-70688"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389661"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-916853"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9609523"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70688"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71384"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-8964539"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389661"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798695"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71262"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-9837999"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9845614"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9609523"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71262"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798695"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696273"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9609523"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-389661"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71384"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70688"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-211945"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-211945"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-5365859"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798163"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9837999"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-211945"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9845614"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Myoepithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927432"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9696273"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-8964539"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70688"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798695"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9603798"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-389661"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-8964539"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-211945"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9603798"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-196757"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-70350"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71262"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-5365859"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-916853"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696273"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798163"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9609523"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-6798695"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9845614"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696270"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9845614"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70688"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-380612"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-211945"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-380612"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9603798"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-71384"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389661"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70350"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-211945"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-71064"
+                },
+                {
+                  "name" : "Smooth Muscle Contraction",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-445355"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71384"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-389599"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389599"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71064"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798163"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-XTR-196757"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9837999"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-380612"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70350"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-196757"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-380612"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-9837999"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389599"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-5365859"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-71384"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-70350"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-71064"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9837999"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-6798695"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71064"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-389599"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70350"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-6798163"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-6798163"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9603798"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9845614"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-70895"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70350"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-8964539"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70895"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DME-70895"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71064"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9609523"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Alveolar Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927426"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9837999"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696270"
+                }
+              ]
+            }
+          },
+          "model-ac" : "4qgkA02",
+          "evalue" : 2.4E-164,
+          "score" : 549.1,
+          "source" : "CATH-Gene3D",
+          "locations" : [
+            {
+              "start" : 230,
+              "end" : 433,
+              "representative" : false,
+              "hmmStart" : 7,
+              "hmmEnd" : 415,
+              "hmmLength" : 416,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 2.8E-164,
+              "score" : 548.9,
+              "envelopeStart" : 29,
+              "envelopeEnd" : 452,
+              "location-fragments" : [
+                {
+                  "start" : 230,
+                  "end" : 433,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "cd07134",
+            "name" : "ALDH_AlkH-like",
+            "description" : "Pseudomonas putida Aldehyde dehydrogenase AlkH-like",
+            "type" : "Domain",
+            "signatureLibraryRelease" : {
+              "library" : "CDD",
+              "version" : "3.21"
+            },
+            "entry" : null
+          },
+          "model-ac" : "cd07134",
+          "source" : "CDD",
+          "locations" : [
+            {
+              "start" : 21,
+              "end" : 455,
+              "representative" : false,
+              "evalue" : 0.0,
+              "score" : 752.907,
+              "location-fragments" : [
+                {
+                  "start" : 21,
+                  "end" : 455,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ],
+              "sites" : [
+                {
+                  "description" : "NAD(P) binding site",
+                  "numLocations" : 12,
+                  "siteLocations" : [
+                    {
+                      "start" : 158,
+                      "end" : 158,
+                      "residue" : "E"
+                    },
+                    {
+                      "start" : 130,
+                      "end" : 130,
+                      "residue" : "P"
+                    },
+                    {
+                      "start" : 131,
+                      "end" : 131,
+                      "residue" : "W"
+                    },
+                    {
+                      "start" : 132,
+                      "end" : 132,
+                      "residue" : "N"
+                    },
+                    {
+                      "start" : 187,
+                      "end" : 187,
+                      "residue" : "A"
+                    },
+                    {
+                      "start" : 205,
+                      "end" : 205,
+                      "residue" : "G"
+                    },
+                    {
+                      "start" : 307,
+                      "end" : 307,
+                      "residue" : "N"
+                    },
+                    {
+                      "start" : 309,
+                      "end" : 309,
+                      "residue" : "R"
+                    },
+                    {
+                      "start" : 310,
+                      "end" : 310,
+                      "residue" : "H"
+                    },
+                    {
+                      "start" : 313,
+                      "end" : 313,
+                      "residue" : "R"
+                    },
+                    {
+                      "start" : 359,
+                      "end" : 359,
+                      "residue" : "E"
+                    },
+                    {
+                      "start" : 361,
+                      "end" : 361,
+                      "residue" : "F"
+                    }
+                  ]
+                },
+                {
+                  "description" : "catalytic residues",
+                  "numLocations" : 4,
+                  "siteLocations" : [
+                    {
+                      "start" : 132,
+                      "end" : 132,
+                      "residue" : "N"
+                    },
+                    {
+                      "start" : 227,
+                      "end" : 227,
+                      "residue" : "E"
+                    },
+                    {
+                      "start" : 258,
+                      "end" : 258,
+                      "residue" : "G"
+                    },
+                    {
+                      "start" : 261,
+                      "end" : 261,
+                      "residue" : "C"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PTHR43570",
+            "name" : null,
+            "description" : "ALDEHYDE DEHYDROGENASE",
+            "type" : "Family",
+            "signatureLibraryRelease" : {
+              "library" : "PANTHER",
+              "version" : "19.0"
+            },
+            "entry" : {
+              "accession" : "IPR012394",
+              "name" : "Aldehyde_DH_NAD(P)",
+              "description" : "Aldehyde dehydrogenase NAD(P)-dependent",
+              "type" : "Family",
+              "goXRefs" : [
+                {
+                  "name" : "aldehyde metabolic process",
+                  "databaseName" : "GO",
+                  "category" : "BIOLOGICAL_PROCESS",
+                  "id" : "GO:0006081"
+                }
+              ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9845614"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696273"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9845614"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-6798695"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9609523"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798695"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9845614"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389599"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-211945"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9603798"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9609523"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-211945"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-389599"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798695"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389599"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9845614"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9609523"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798695"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389599"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9609523"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-211945"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-6798695"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-211945"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-389599"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-211945"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9845614"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9696273"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9845614"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-5365859"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798695"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9603798"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9603798"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9609523"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-211945"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696270"
+                }
+              ]
+            }
+          },
+          "model-ac" : "PTHR43570:SF20",
+          "name" : "ALDEHYDE DEHYDROGENASE",
+          "evalue" : 2.7E-153,
+          "score" : 522.9,
+          "proteinClass" : null,
+          "graftPoint" : "PTN001364647",
+          "ancestralNode" : "AN640",
+          "goXRefs" : [
+            {
+              "name" : "cytoplasm",
+              "databaseName" : "GO",
+              "category" : "CELLULAR_COMPONENT",
+              "id" : "GO:0005737"
+            },
+            {
+              "name" : "aldehyde metabolic process",
+              "databaseName" : "GO",
+              "category" : "BIOLOGICAL_PROCESS",
+              "id" : "GO:0006081"
+            },
+            {
+              "name" : "aldehyde dehydrogenase (NAD+) activity",
+              "databaseName" : "GO",
+              "category" : "MOLECULAR_FUNCTION",
+              "id" : "GO:0004029"
+            }
+          ],
+          "source" : "PANTHER",
+          "locations" : [
+            {
+              "start" : 29,
+              "end" : 480,
+              "representative" : false,
+              "evalue" : 2.7E-153,
+              "score" : 522.9,
+              "hmmStart" : 16,
+              "hmmEnd" : 464,
+              "hmmLength" : 492,
+              "hmmBounds" : "INCOMPLETE",
+              "envelopeStart" : 14,
+              "envelopeEnd" : 482,
+              "location-fragments" : [
+                {
+                  "start" : 29,
+                  "end" : 480,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PIRSF036492",
+            "name" : "ALDH",
+            "description" : "Aldehyde dehydrogenase",
+            "type" : "Family",
+            "signatureLibraryRelease" : {
+              "library" : "PIRSF",
+              "version" : "3.10"
+            },
+            "entry" : {
+              "accession" : "IPR012394",
+              "name" : "Aldehyde_DH_NAD(P)",
+              "description" : "Aldehyde dehydrogenase NAD(P)-dependent",
+              "type" : "Family",
+              "goXRefs" : [
+                {
+                  "name" : "aldehyde metabolic process",
+                  "databaseName" : "GO",
+                  "category" : "BIOLOGICAL_PROCESS",
+                  "id" : "GO:0006081"
+                }
+              ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9845614"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696273"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9845614"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-6798695"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9609523"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798695"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9845614"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389599"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-211945"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9603798"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9609523"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-211945"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-389599"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798695"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389599"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9845614"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9609523"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798695"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389599"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9609523"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-211945"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-6798695"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-211945"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-389599"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-211945"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9845614"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9696273"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9845614"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-5365859"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798695"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9603798"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9603798"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9609523"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-211945"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696270"
+                }
+              ]
+            }
+          },
+          "model-ac" : "PIRSF036492",
+          "evalue" : 3.9E-173,
+          "score" : 574.5,
+          "source" : "PIRSF",
+          "locations" : [
+            {
+              "start" : 23,
+              "end" : 477,
+              "representative" : true,
+              "hmmStart" : 15,
+              "hmmEnd" : 480,
+              "hmmLength" : 499,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 3.9E-173,
+              "score" : 574.5,
+              "envelopeStart" : 10,
+              "envelopeEnd" : 483,
+              "location-fragments" : [
+                {
+                  "start" : 23,
+                  "end" : 477,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PIRSR000197-1",
+            "name" : "PIRSR000197-1",
+            "description" : null,
+            "type" : "Region",
+            "signatureLibraryRelease" : {
+              "library" : "PIRSR",
+              "version" : "2025_05"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PIRSR000197-1",
+          "evalue" : 8.6E-52,
+          "score" : 174.4,
+          "source" : "PIRSR",
+          "locations" : [
+            {
+              "start" : 113,
+              "end" : 440,
+              "representative" : false,
+              "hmmStart" : 676,
+              "hmmEnd" : 1007,
+              "hmmLength" : 1202,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 8.6E-52,
+              "score" : 174.4,
+              "envelopeStart" : 4,
+              "envelopeEnd" : 457,
+              "location-fragments" : [
+                {
+                  "start" : 113,
+                  "end" : 440,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ],
+              "sites" : [
+                {
+                  "description" : "ACT_SITE",
+                  "numLocations" : 2,
+                  "siteLocations" : [
+                    {
+                      "start" : 227,
+                      "end" : 227,
+                      "residue" : "E"
+                    },
+                    {
+                      "start" : 261,
+                      "end" : 261,
+                      "residue" : "C"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PIRSR036489-3",
+            "name" : "PIRSR036489-3",
+            "description" : null,
+            "type" : "Region",
+            "signatureLibraryRelease" : {
+              "library" : "PIRSR",
+              "version" : "2025_05"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PIRSR036489-3",
+          "evalue" : 1.4E-56,
+          "score" : 189.9,
+          "source" : "PIRSR",
+          "locations" : [
+            {
+              "start" : 117,
+              "end" : 451,
+              "representative" : false,
+              "hmmStart" : 559,
+              "hmmEnd" : 896,
+              "hmmLength" : 902,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 1.4E-56,
+              "score" : 189.9,
+              "envelopeStart" : 113,
+              "envelopeEnd" : 455,
+              "location-fragments" : [
+                {
+                  "start" : 117,
+                  "end" : 451,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ],
+              "sites" : [
+                {
+                  "description" : "NP_BIND: NADP",
+                  "numLocations" : 2,
+                  "siteLocations" : [
+                    {
+                      "start" : 205,
+                      "end" : 206,
+                      "residue" : "GS"
+                    },
+                    {
+                      "start" : 359,
+                      "end" : 361,
+                      "residue" : "ELF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PIRSR036492-1",
+            "name" : "PIRSR036492-1",
+            "description" : null,
+            "type" : "Region",
+            "signatureLibraryRelease" : {
+              "library" : "PIRSR",
+              "version" : "2025_05"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PIRSR036492-1",
+          "evalue" : 8.2E-182,
+          "score" : 603.2,
+          "source" : "PIRSR",
+          "locations" : [
+            {
+              "start" : 20,
+              "end" : 480,
+              "representative" : false,
+              "hmmStart" : 18,
+              "hmmEnd" : 477,
+              "hmmLength" : 479,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 8.2E-182,
+              "score" : 603.2,
+              "envelopeStart" : 5,
+              "envelopeEnd" : 482,
+              "location-fragments" : [
+                {
+                  "start" : 20,
+                  "end" : 480,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ],
+              "sites" : [
+                {
+                  "description" : "ACT_SITE",
+                  "numLocations" : 2,
+                  "siteLocations" : [
+                    {
+                      "start" : 227,
+                      "end" : 227,
+                      "residue" : "E"
+                    },
+                    {
+                      "start" : 261,
+                      "end" : 261,
+                      "residue" : "C"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PIRSR617656-1",
+            "name" : "PIRSR617656-1",
+            "description" : null,
+            "type" : "Region",
+            "signatureLibraryRelease" : {
+              "library" : "PIRSR",
+              "version" : "2025_05"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PIRSR617656-1",
+          "evalue" : 2.5E-56,
+          "score" : 189.3,
+          "source" : "PIRSR",
+          "locations" : [
+            {
+              "start" : 121,
+              "end" : 452,
+              "representative" : false,
+              "hmmStart" : 148,
+              "hmmEnd" : 477,
+              "hmmLength" : 483,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 2.5E-56,
+              "score" : 189.3,
+              "envelopeStart" : 111,
+              "envelopeEnd" : 454,
+              "location-fragments" : [
+                {
+                  "start" : 121,
+                  "end" : 452,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ],
+              "sites" : [
+                {
+                  "description" : "ACT_SITE: Nucleophile",
+                  "numLocations" : 1,
+                  "siteLocations" : [
+                    {
+                      "start" : 261,
+                      "end" : 261,
+                      "residue" : "C"
+                    }
+                  ]
+                },
+                {
+                  "description" : "ACT_SITE: Proton donor/acceptor",
+                  "numLocations" : 1,
+                  "siteLocations" : [
+                    {
+                      "start" : 227,
+                      "end" : 227,
+                      "residue" : "E"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PIRSR617656-3",
+            "name" : "PIRSR617656-3",
+            "description" : null,
+            "type" : "Region",
+            "signatureLibraryRelease" : {
+              "library" : "PIRSR",
+              "version" : "2025_05"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PIRSR617656-3",
+          "evalue" : 2.5E-56,
+          "score" : 189.3,
+          "source" : "PIRSR",
+          "locations" : [
+            {
+              "start" : 121,
+              "end" : 452,
+              "representative" : false,
+              "hmmStart" : 148,
+              "hmmEnd" : 477,
+              "hmmLength" : 483,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 2.5E-56,
+              "score" : 189.3,
+              "envelopeStart" : 111,
+              "envelopeEnd" : 454,
+              "location-fragments" : [
+                {
+                  "start" : 121,
+                  "end" : 452,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ],
+              "sites" : [
+                {
+                  "description" : "BINDING: NAD",
+                  "numLocations" : 2,
+                  "siteLocations" : [
+                    {
+                      "start" : 206,
+                      "end" : 206,
+                      "residue" : "S"
+                    },
+                    {
+                      "start" : 359,
+                      "end" : 359,
+                      "residue" : "E"
+                    }
+                  ]
+                },
+                {
+                  "description" : "NP_BIND: NAD",
+                  "numLocations" : 1,
+                  "siteLocations" : [
+                    {
+                      "start" : 155,
+                      "end" : 158,
+                      "residue" : "KPSE"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PS00070",
+            "name" : "ALDEHYDE_DEHYDR_CYS",
+            "description" : "Aldehyde dehydrogenases cysteine active site",
+            "type" : "Conserved_site",
+            "signatureLibraryRelease" : {
+              "library" : "PROSITE patterns",
+              "version" : "2026_01"
+            },
+            "entry" : {
+              "accession" : "IPR016160",
+              "name" : "Ald_DH_CS_CYS",
+              "description" : "Aldehyde dehydrogenase, cysteine active site",
+              "type" : "Conserved_site",
+              "goXRefs" : [
+                {
+                  "name" : "oxidoreductase activity",
+                  "databaseName" : "GO",
+                  "category" : "MOLECULAR_FUNCTION",
+                  "id" : "GO:0016491"
+                }
+              ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-380612"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-196757"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Stem Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9938206"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-5365859"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-916853"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-916853"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-916853"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389599"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71384"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-71384"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Luminal Epithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927418"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-70688"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389661"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71262"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70688"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71384"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389661"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798695"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71262"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-9837999"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9845614"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9609523"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71262"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798695"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696273"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9609523"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-389661"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71384"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70688"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-211945"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-5365859"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9837999"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-211945"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9845614"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Myoepithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927432"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-5365859"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70688"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798695"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-389661"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9603798"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-196757"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-70350"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71262"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696273"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-5365859"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9609523"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696270"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9845614"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70688"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-380612"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-211945"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-380612"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9603798"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-71384"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389661"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70350"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-211945"
+                },
+                {
+                  "name" : "Smooth Muscle Contraction",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-445355"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71384"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389599"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-XTR-196757"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9837999"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-380612"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70350"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-196757"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-380612"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-9837999"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389599"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-5365859"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-71384"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-70350"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9837999"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70350"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9603798"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-70895"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70350"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70895"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DME-70895"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Alveolar Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927426"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9837999"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696270"
+                }
+              ]
+            }
+          },
+          "model-ac" : "PS00070",
+          "source" : "PROSITE patterns",
+          "locations" : [
+            {
+              "start" : 254,
+              "end" : 265,
+              "representative" : false,
+              "level" : null,
+              "cigarAlignment" : "1M1I10M",
+              "alignment" : "FaNNGQTCIAPD",
+              "location-fragments" : [
+                {
+                  "start" : 254,
+                  "end" : 265,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PS00687",
+            "name" : "ALDEHYDE_DEHYDR_GLU",
+            "description" : "Aldehyde dehydrogenases glutamic acid active site",
+            "type" : "Conserved_site",
+            "signatureLibraryRelease" : {
+              "library" : "PROSITE patterns",
+              "version" : "2026_01"
+            },
+            "entry" : {
+              "accession" : "IPR029510",
+              "name" : "Ald_DH_CS_GLU",
+              "description" : "Aldehyde dehydrogenase, glutamic acid active site",
+              "type" : "Conserved_site",
+              "goXRefs" : [
+                {
+                  "name" : "oxidoreductase activity",
+                  "databaseName" : "GO",
+                  "category" : "MOLECULAR_FUNCTION",
+                  "id" : "GO:0016491"
+                }
+              ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798163"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71064"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-380612"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-196757"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Stem Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9938206"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9845614"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-5365859"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-916853"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798695"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-916853"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-916853"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389599"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71384"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-71384"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Luminal Epithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927418"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-70688"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71262"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389661"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-916853"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9609523"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70688"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71384"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798695"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389661"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71262"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-9837999"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9845614"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9609523"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71262"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798695"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696273"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9609523"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71384"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-389661"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70688"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-211945"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-211945"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-5365859"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798163"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9837999"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-211945"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9845614"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Myoepithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927432"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9696273"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70688"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798695"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9603798"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-389661"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-211945"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9603798"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-196757"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-70350"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71262"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-5365859"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-916853"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696273"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798163"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9609523"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-6798695"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9845614"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696270"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9845614"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70688"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-380612"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-211945"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-380612"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9603798"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-71384"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389661"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70350"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-211945"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-71064"
+                },
+                {
+                  "name" : "Smooth Muscle Contraction",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-445355"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71384"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-389599"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389599"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71064"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798163"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-XTR-196757"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9837999"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-380612"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70350"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-196757"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-380612"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-9837999"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389599"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-5365859"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-71384"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-70350"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-71064"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9837999"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-6798695"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71064"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-389599"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70350"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-6798163"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-6798163"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9603798"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9845614"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70350"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71064"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9609523"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Alveolar Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927426"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9837999"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696270"
+                }
+              ]
+            }
+          },
+          "model-ac" : "PS00687",
+          "source" : "PROSITE patterns",
+          "locations" : [
+            {
+              "start" : 226,
+              "end" : 233,
+              "representative" : false,
+              "level" : null,
+              "cigarAlignment" : "8M",
+              "alignment" : "LELGGKSP",
+              "location-fragments" : [
+                {
+                  "start" : 226,
+                  "end" : 233,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "SSF53720",
+            "name" : null,
+            "description" : "ALDH-like",
+            "type" : "Homologous_superfamily",
+            "signatureLibraryRelease" : {
+              "library" : "SUPERFAMILY",
+              "version" : "1.75"
+            },
+            "entry" : {
+              "accession" : "IPR016161",
+              "name" : "Ald_DH/histidinol_DH",
+              "description" : "Aldehyde/histidinol dehydrogenase",
+              "type" : "Homologous_superfamily",
+              "goXRefs" : [ ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798163"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71064"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-380612"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-196757"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Stem Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9938206"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9845614"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-8964539"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-5365859"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-916853"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798695"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-916853"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-916853"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389599"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71384"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-71384"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Luminal Epithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927418"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-70688"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389661"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-916853"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9609523"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70688"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71384"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-8964539"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389661"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798695"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71262"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-9837999"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9845614"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9609523"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71262"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798695"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696273"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9609523"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-389661"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71384"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70688"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-211945"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-211945"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-5365859"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798163"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9837999"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-211945"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9845614"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Myoepithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927432"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9696273"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-8964539"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70688"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798695"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9603798"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-389661"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-8964539"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-211945"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9603798"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-196757"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-70350"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71262"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-5365859"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-916853"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696273"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798163"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9609523"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-6798695"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9845614"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696270"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9845614"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70688"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-380612"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-211945"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-380612"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9603798"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-71384"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389661"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70350"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-211945"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-71064"
+                },
+                {
+                  "name" : "Smooth Muscle Contraction",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-445355"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71384"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-389599"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389599"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71064"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798163"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-XTR-196757"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9837999"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-380612"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70350"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-196757"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-380612"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-9837999"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389599"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-5365859"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-71384"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-70350"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-71064"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9837999"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-6798695"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71064"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-389599"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70350"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-6798163"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-6798163"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9603798"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9845614"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-70895"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70350"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-8964539"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70895"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DME-70895"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71064"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9609523"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Alveolar Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927426"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9837999"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696270"
+                }
+              ]
+            }
+          },
+          "model-ac" : "0044574",
+          "source" : "SUPERFAMILY",
+          "locations" : [
+            {
+              "start" : 10,
+              "end" : 454,
+              "representative" : true,
+              "hmmLength" : 516,
+              "evalue" : 2.62E-129,
+              "location-fragments" : [
+                {
+                  "start" : 10,
+                  "end" : 454,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PF00171",
+            "name" : "Aldedh",
+            "description" : "Aldehyde dehydrogenase family",
+            "type" : "Family",
+            "signatureLibraryRelease" : {
+              "library" : "Pfam",
+              "version" : "39.0"
+            },
+            "entry" : {
+              "accession" : "IPR015590",
+              "name" : "Aldehyde_DH_dom",
+              "description" : "Aldehyde dehydrogenase domain",
+              "type" : "Domain",
+              "goXRefs" : [ ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798163"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71064"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-380612"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-196757"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Stem Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9938206"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9845614"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-8964539"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-5365859"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-916853"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-6798695"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-916853"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-916853"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389599"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71384"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-71384"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Luminal Epithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927418"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-70688"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-389661"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71262"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-916853"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9609523"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70688"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71384"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-8964539"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389661"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798695"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71262"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-9837999"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9845614"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9609523"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71262"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696270"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798695"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696273"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9837999"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9609523"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70895"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-389661"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-71384"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70688"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9603798"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-211945"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-211945"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-5365859"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-6798163"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9837999"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-211945"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9845614"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Myoepithelial Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927432"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9696273"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-8964539"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70688"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798695"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9603798"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-389661"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-8964539"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-211945"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9603798"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-196757"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-70350"
+                },
+                {
+                  "name" : "Carnitine synthesis",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-71262"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-5365859"
+                },
+                {
+                  "name" : "Degradation of GABA",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-916853"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9696273"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-6798163"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9609523"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-6798695"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-9845614"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9696270"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9845614"
+                },
+                {
+                  "name" : "Proline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70688"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-380612"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-211945"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-380612"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-9603798"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-71384"
+                },
+                {
+                  "name" : "Glyoxylate metabolism and glycine degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389661"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70350"
+                },
+                {
+                  "name" : "Phase I - Functionalization of compounds",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-211945"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-71064"
+                },
+                {
+                  "name" : "Smooth Muscle Contraction",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-445355"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71384"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-5365859"
+                },
+                {
+                  "name" : "RND1 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696273"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-389599"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-389599"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-71064"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-6798163"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-XTR-196757"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9837999"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-380612"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-70350"
+                },
+                {
+                  "name" : "Metabolism of folate and pterines",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-196757"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-380612"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SSC-9837999"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-389599"
+                },
+                {
+                  "name" : "RA biosynthesis pathway",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-5365859"
+                },
+                {
+                  "name" : "Metabolism of serotonin",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-380612"
+                },
+                {
+                  "name" : "Ethanol oxidation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-71384"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SPO-70350"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-71064"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-9837999"
+                },
+                {
+                  "name" : "Neutrophil degranulation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-6798695"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-71064"
+                },
+                {
+                  "name" : "Alpha-oxidation of phytanate",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-389599"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-70350"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DRE-6798163"
+                },
+                {
+                  "name" : "Choline catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-CEL-6798163"
+                },
+                {
+                  "name" : "Class I peroxisomal membrane protein import",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9603798"
+                },
+                {
+                  "name" : "Sphingolipid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-BTA-9845614"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DDI-70895"
+                },
+                {
+                  "name" : "Fructose catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-RNO-70350"
+                },
+                {
+                  "name" : "Glutamate and glutamine metabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-8964539"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-MMU-70895"
+                },
+                {
+                  "name" : "Branched-chain amino acid catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-DME-70895"
+                },
+                {
+                  "name" : "Lysine catabolism",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-71064"
+                },
+                {
+                  "name" : "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9609523"
+                },
+                {
+                  "name" : "Developmental Lineage of Mammary Gland Alveolar Cells",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9927426"
+                },
+                {
+                  "name" : "Mitochondrial protein degradation",
+                  "databaseName" : "Reactome",
+                  "id" : "R-SCE-9837999"
+                },
+                {
+                  "name" : "RND2 GTPase cycle",
+                  "databaseName" : "Reactome",
+                  "id" : "R-HSA-9696270"
+                }
+              ]
+            }
+          },
+          "model-ac" : "PF00171",
+          "evalue" : 2.7E-99,
+          "score" : 344.5,
+          "source" : "Pfam",
+          "locations" : [
+            {
+              "start" : 10,
+              "end" : 451,
+              "representative" : false,
+              "hmmStart" : 21,
+              "hmmEnd" : 459,
+              "hmmLength" : 461,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 3.3E-99,
+              "score" : 344.2,
+              "envelopeStart" : 4,
+              "envelopeEnd" : 453,
+              "location-fragments" : [
+                {
+                  "start" : 10,
+                  "end" : 451,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.40.605.10:FF:000004",
+            "name" : null,
+            "description" : "Aldehyde dehydrogenase",
+            "type" : "Region",
+            "signatureLibraryRelease" : {
+              "library" : "CATH-FunFam",
+              "version" : "4.3.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "3.40.605.10-FF-000004",
+          "evalue" : 1.8E-70,
+          "score" : 238.8,
+          "source" : "CATH-FunFam",
+          "locations" : [
+            {
+              "start" : 29,
+              "end" : 231,
+              "representative" : false,
+              "hmmStart" : 6,
+              "hmmEnd" : 202,
+              "hmmLength" : 219,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 6.4E-67,
+              "score" : 227.2,
+              "envelopeStart" : 29,
+              "envelopeEnd" : 233,
+              "location-fragments" : [
+                {
+                  "start" : 29,
+                  "end" : 231,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.40.309.10:FF:000003",
+            "name" : null,
+            "description" : "Aldehyde dehydrogenase",
+            "type" : "Region",
+            "signatureLibraryRelease" : {
+              "library" : "CATH-FunFam",
+              "version" : "4.3.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "3.40.309.10-FF-000003",
+          "evalue" : 2.6E-66,
+          "score" : 224.8,
+          "source" : "CATH-FunFam",
+          "locations" : [
+            {
+              "start" : 232,
+              "end" : 433,
+              "representative" : false,
+              "hmmStart" : 1,
+              "hmmEnd" : 197,
+              "hmmLength" : 197,
+              "hmmBounds" : "COMPLETE",
+              "evalue" : 3.7E-66,
+              "score" : 224.3,
+              "envelopeStart" : 230,
+              "envelopeEnd" : 433,
+              "location-fragments" : [
+                {
+                  "start" : 232,
+                  "end" : 433,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PS00070",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "PROSITE patterns",
+              "version" : "2025_01"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PS00070",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 254,
+              "end" : 265,
+              "score" : 0.99978656,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 254,
+                  "end" : 265,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "cd07134",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "CDD",
+              "version" : "3.21"
+            },
+            "entry" : null
+          },
+          "model-ac" : "cd07134",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 22,
+              "end" : 455,
+              "score" : 0.99977577,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 22,
+                  "end" : 455,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.40.309.10",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "G3DSA:3.40.309.10",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 230,
+              "end" : 433,
+              "score" : 0.9999021,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 230,
+                  "end" : 433,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.40.605.10",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "G3DSA:3.40.605.10",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 38,
+              "end" : 451,
+              "score" : 0.9997984,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 38,
+                  "end" : 229,
+                  "dc-status" : "C_TERMINAL_DISC"
+                },
+                {
+                  "start" : 434,
+                  "end" : 451,
+                  "dc-status" : "N_TERMINAL_DISC"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PS00687",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "PROSITE patterns",
+              "version" : "2025_01"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PS00687",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 226,
+              "end" : 233,
+              "score" : 0.9999418,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 226,
+                  "end" : 233,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PTHR43570",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "PANTHER",
+              "version" : "19.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PTHR43570",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 23,
+              "end" : 481,
+              "score" : 0.9995851,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 23,
+                  "end" : 481,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "SSF53720",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "SUPERFAMILY",
+              "version" : "1.75"
+            },
+            "entry" : null
+          },
+          "model-ac" : "SSF53720",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 20,
+              "end" : 455,
+              "score" : 0.99979496,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 20,
+                  "end" : 455,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PF00171",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "Pfam",
+              "version" : "37.3"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PF00171",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 21,
+              "end" : 452,
+              "score" : 0.99994874,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 21,
+                  "end" : 452,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PIRSF036492",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "PIRSF",
+              "version" : "3.10"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PIRSF036492",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 11,
+              "end" : 483,
+              "score" : 0.99994993,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 11,
+                  "end" : 483,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "xref" : [
+        {
+          "name" : "WP_011589980.1 aldehyde dehydrogenase family protein",
+          "id" : "WP_011589980.1"
+        }
+      ]
+    }
+  ]
+}

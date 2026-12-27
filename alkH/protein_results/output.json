@@ -1,0 +1,40 @@
+{
+  "INFO": {
+    "failedjobs": 0,
+    "size": 1
+  },
+  "CSV_FILE": "/services/SignalP-6.0/tmp/6B30FFD3002745E375D84AED/prediction_results.txt",
+  "MATURE_FILE": "/services/SignalP-6.0/tmp/6B30FFD3002745E375D84AED/processed_entries.fasta",
+  "GFF_FILE": "/services/SignalP-6.0/tmp/6B30FFD3002745E375D84AED/output.gff3",
+  "ZIP_FILE": "/services/SignalP-6.0/tmp/6B30FFD3002745E375D84AED/output_all_results.zip",
+  "SEQUENCES": {
+    "WP_011589980.1 aldehyde dehydrogenase family protein": {
+      "Name": "WP_011589980.1 aldehyde dehydrogenase family protein",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6B30FFD3002745E375D84AED/output_WP_011589980_1_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6B30FFD3002745E375D84AED/output_WP_011589980_1_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B30FFD3002745E375D84AED/output_WP_011589980_1_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    }
+  },
+  "FORMAT": "all",
+  "ORG": "other",
+  "MODE": "fast",
+  "REGION_GFF_FILE": "/services/SignalP-6.0/tmp/6B30FFD3002745E375D84AED/region_output.gff3"
+}
