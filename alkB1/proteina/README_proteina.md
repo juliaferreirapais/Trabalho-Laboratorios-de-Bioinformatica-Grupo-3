@@ -1,5 +1,5 @@
 ## A proteína AlkB1 de Alcanivorax borkumensis SK2
-#Júlia Pais · Grupo 3 ·
+# Júlia Pais · Grupo 3 ·
 
 A AlkB1 é uma enzima da membrana interna da bactéria que transforma alcanos em álcoois. Por exemplo, ao adicionar um grupo hidroxilo (–OH) a uma das extremidades do octano, forma octan-1-ol.
 # Como identificar a função da proteína?
