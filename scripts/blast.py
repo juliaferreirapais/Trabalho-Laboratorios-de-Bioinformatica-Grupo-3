@@ -23,21 +23,31 @@ def run_blast(input_data, program, database, hitlist_size=500, e_value=10.0, low
     Retorna:
     - dict: dicionário com chaves "seq_1", "seq_2", ... e os respetivos objetos Blast record do Biopython.
     """
-    
     # Valida e carrega as sequências consoante o tipo de entrada
     if isinstance(input_data, str) and os.path.isfile(input_data):
-        seq_records = list(SeqIO.parse(input_data, "fasta"))
+        # O with fecha o FASTA assim que termina a leitura.
+        with open(input_data, "r", encoding="utf-8") as f:
+            seq_records = list(SeqIO.parse(f, "fasta"))
     elif isinstance(input_data, str):
+        # Um nome de ficheiro errado era enviado ao BLAST como se fosse uma sequência.
+        if input_data.lower().endswith((".fasta", ".fa", ".faa", ".fna", ".fas", ".ffn")):
+            raise FileNotFoundError(f"Ficheiro FASTA não encontrado: {input_data}")
         seq_records = [SeqRecord(Seq(input_data), id="input_sequence")]
     elif isinstance(input_data, SeqRecord):
         seq_records = [input_data]
     else:
         raise TypeError("input_data inválido")
 
+# Um FASTA vazio não tem nenhuma sequência para pesquisar.
+if not seq_records:
+    raise ValueError("O ficheiro FASTA está vazio.")
+
     resultados = {}
 
-    for i, seq in enumerate(seq_records, start=1):
+   for i, seq in enumerate(seq_records, start=1):
         seq_str = str(seq.seq)
+        if not seq_str.strip():
+            raise ValueError(f"O registo {seq.id} não tem sequência.")
 
         # Define o nome do ficheiro XML (usa o GeneID se existir, senão usa o ID da sequência)
         match = re.search(r'\[GeneID=(\d+)\]', seq.description)
@@ -45,10 +55,15 @@ def run_blast(input_data, program, database, hitlist_size=500, e_value=10.0, low
             safe_id = match.group(1)
         else:
             safe_id = re.sub(r'[^A-Za-z0-9_\-]', '_', seq.id)
-        xml_name = f"blast_result_{safe_id}_{program}.xml"
+        # Com o mesmo ID, o programa podia ler o XML anterior sem dar erro.
+        # A chave distingue pesquisas com sequências ou parâmetros diferentes.
+        pesquisa = str([seq_str, database, hitlist_size, float(e_value), low_complexity_filter, entrez_query])
+        chave = hashlib.sha256(pesquisa.encode()).hexdigest()[:12]
+        xml_name = f"blast_result_{safe_id}_{program}_{chave}.xml"
 
         # Evita repetir a pesquisa ao NCBI se o ficheiro já estiver guardado localmente
-        if os.path.exists(xml_name):
+        em_cache = os.path.isfile(xml_name) and os.path.getsize(xml_name) > 0
+        if em_cache:
             print(f"A carregar {xml_name} (em cache)")
             with open(xml_name, "r", encoding="utf-8") as f:
                 xml_text = f.read()
@@ -68,13 +83,14 @@ def run_blast(input_data, program, database, hitlist_size=500, e_value=10.0, low
             xml_text = handle.read()
             handle.close()
 
-            # Guarda o resultado bruto em XML para uso futuro
-            if save_xml:
-                with open(xml_name, "w", encoding="utf-8") as f:
-                    f.write(xml_text)
-            
-        # Faz o parsing do XML e guarda o registo no dicionário
+        # Lê o XML antes de o guardar, para não gravar uma resposta inválida do NCBI.
+        if not xml_text.startswith("<?xml"):
+            raise ValueError(f"O resultado de {seq.id} não está em formato XML.")
         blast_record = NCBIXML.read(StringIO(xml_text))
+        if save_xml and not em_cache:
+            with open(xml_name, "w", encoding="utf-8") as f:
+                f.write(xml_text)
+
         resultados[f"seq_{i}"] = blast_record
 
     return resultados
