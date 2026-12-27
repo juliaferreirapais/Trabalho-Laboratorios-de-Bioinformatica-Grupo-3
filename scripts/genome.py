@@ -12,15 +12,13 @@ def _match_gene_id(qualifiers, gene_id):
     locus_tags = qualifiers.get("locus_tag", [])
     old_locus_tags = qualifiers.get("old_locus_tag", [])
 
+    # O mesmo número pode existir noutra base de dados. Comparar apenas
+    # o fim da referência podia selecionar o gene errado.
     return (
         gene_id_str in locus_tags
         or gene_id_str in old_locus_tags
-        or any(
-            ref == gene_id_str
-            or ref == f"GeneID:{gene_id_str}"
-            or ref.endswith(f":{gene_id_str}")
-            for ref in db_xrefs
-        )
+        or gene_id_str in db_xrefs
+        or f"GeneID:{gene_id_str}" in db_xrefs
     )
 
 
@@ -56,23 +54,23 @@ def listar_registos(email, termo, db="nucleotide", retmax=20, api_key=None):
     if api_key:
         Entrez.api_key = api_key
 
-    handle = Entrez.esearch(db=db, term=termo, retmax=retmax)
-    search = Entrez.read(handle)
-    handle.close()
+    # O with fecha a resposta mesmo que ocorra um erro durante a leitura.
+    with Entrez.esearch(db=db, term=termo, retmax=retmax) as handle:
+        search = Entrez.read(handle)
     ids = search.get("IdList", [])
     if not ids:
         print(f"Sem resultados para: {termo}")
         return []
 
-    handle = Entrez.esummary(db=db, id=",".join(ids))
-    summaries = Entrez.read(handle)
-    handle.close()
+    with Entrez.esummary(db=db, id=",".join(ids)) as handle:
+        summaries = Entrez.read(handle)
 
     registos = []
     for s in summaries:
         registos.append({
             "caption": s.get("Caption", ""),
-            "accession": s.get("Accession", ""),
+            # Alguns resultados só trazem o identificador com a versão.
+            "accession": s.get("Accession") or s.get("AccessionVersion", ""),
             "title": s.get("Title", ""),
             "length": s.get("Slen", ""),
             "update_date": s.get("UpdateDate", ""),
@@ -94,9 +92,15 @@ def buscar_genoma(email, cod_NCBI, api_key=None, output_dir=".", force_download=
     os.makedirs(output_dir, exist_ok=True)
     gb_path = os.path.join(output_dir, f"{cod_NCBI}.gb")
 
-    if os.path.exists(gb_path) and not force_download:
-        print(f"Genoma {cod_NCBI} carregado da cache ({gb_path}).")
-        return gb_path
+    # O ficheiro podia existir e estar vazio. Confirmar que contém registos antes de o usar.
+    if os.path.isfile(gb_path) and not force_download:
+        try:
+            _load_genbank_records(gb_path)
+        except ValueError:
+            print(f"Não foi possível ler os registos de {gb_path}. A repetir o download.")
+        else:
+            print(f"Genoma {cod_NCBI} carregado da cache ({gb_path}).")
+            return gb_path
 
     Entrez.email = email
     Entrez.tool = "BioinformaticsLab2026_Group3"
@@ -104,14 +108,13 @@ def buscar_genoma(email, cod_NCBI, api_key=None, output_dir=".", force_download=
         Entrez.api_key = api_key
 
     try:
-        handle = Entrez.efetch(
+        with Entrez.efetch(
             db="nucleotide",
             id=cod_NCBI,
             rettype="gbwithparts",
             retmode="text",
-        )
-        records = list(SeqIO.parse(handle, "genbank"))
-        handle.close()
+        ) as handle:
+            records = list(SeqIO.parse(handle, "genbank"))
 
         if not records:
             raise ValueError(f"Nenhum registo devolvido para {cod_NCBI}.")
@@ -124,7 +127,7 @@ def buscar_genoma(email, cod_NCBI, api_key=None, output_dir=".", force_download=
         return gb_path
 
     except Exception as e:
-        print("Erro ao contactar o NCBI.")
+        print("Erro ao obter, ler ou guardar o genoma.")
         print(e)
         return None
 
@@ -162,13 +165,19 @@ def extrair_gene(cod_NCBI, gene_id, gb_dir=".", output_dir="."):
                     SeqIO.write(record, output, "fasta")
 
                 print("\n=== GENE ===")
-                print(f"GeneID: {gene_id}")
+                # O identificador usado na pesquisa também pode ser um locus_tag.
+                print(f"Identificador pesquisado: {gene_id}")
                 print(f"Replicão: {rep['replicon']}")
                 print(f"Tipo de molécula: {rep['molecule_type']}")
                 print(f"Topologia: {rep['topology']}")
                 print(f"Locus tag: {locus_tag}")
                 print(f"Gene name: {gene_name}")
-                print(f"Localização: {start}..{end} (strand {strand})")
+                # O GenBank começa em 1. Só ajustamos o início na apresentação.
+                if len(feature.location.parts) == 1:
+                    print(f"Localização (GenBank): {start + 1}..{end} (strand {strand})")
+                else:
+                    # Mostrar os segmentos em separado para não incluir posições entre eles.
+                    print(f"Localização (Biopython): {feature.location}")
                 print(f"db_xref: {db_xref}")
 
                 return {
@@ -212,7 +221,8 @@ def extrair_cds(cod_NCBI, gene_id, gb_dir=".", output_dir="."):
                 start = int(feature.location.start)
                 end = int(feature.location.end)
                 strand = feature.location.strand
-                protein_len = len(translation)
+                # Sem tradução anotada não sabemos o comprimento da proteína.
+                protein_len = len(translation) if translation else None
                 rep = _replicon_info(genome)
 
                 fasta_path = None
@@ -227,15 +237,22 @@ def extrair_cds(cod_NCBI, gene_id, gb_dir=".", output_dir="."):
                         SeqIO.write(record, output, "fasta")
 
                 print("\n=== CDS ===")
-                print(f"GeneID: {gene_id}")
+                print(f"Identificador pesquisado: {gene_id}")
                 print(f"Replicão: {rep['replicon']}")
                 print(f"Tipo de molécula: {rep['molecule_type']}")
                 print(f"Topologia: {rep['topology']}")
                 print(f"Locus tag: {locus_tag}")
                 print(f"Protein ID: {protein_id}")
                 print(f"Produto: {product}")
-                print(f"Comprimento: {protein_len} aa")
-                print(f"Localização: {start}..{end} (strand {strand})")
+                if translation:
+                    print(f"Comprimento: {protein_len} aa")
+                else:
+                    print("Sem tradução anotada. Não foi criado um FASTA da proteína.")
+                # Tal como no gene, o dicionário mantém as coordenadas do Python.
+                if len(feature.location.parts) == 1:
+                    print(f"Localização (GenBank): {start + 1}..{end} (strand {strand})")
+                else:
+                    print(f"Localização (Biopython): {feature.location}")
                 if ec:
                     print(f"EC number: {ec}")
                 if note:
