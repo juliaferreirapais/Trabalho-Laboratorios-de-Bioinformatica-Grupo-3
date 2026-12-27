@@ -32,7 +32,7 @@ def msa_from_blastp_xml(
         blast_record = NCBIXML.read(f)
 
     # Tenta extrair o número/ID da query a partir do nome do ficheiro XML
-    match = re.search(r"blast_result_(\d+)_blastp", xml_file)
+    match = re.search(r"blast_result_(.+?)_blastp", xml_file)
     query_number = match.group(1) if match else "unknown"
 
     query = SeqIO.read(query_fasta, "fasta")
