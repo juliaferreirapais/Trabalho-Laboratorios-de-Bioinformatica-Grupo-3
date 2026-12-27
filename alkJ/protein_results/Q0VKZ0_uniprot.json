@@ -1,0 +1,768 @@
+{
+  "entryType": "UniProtKB unreviewed (TrEMBL)",
+  "primaryAccession": "Q0VKZ0",
+  "uniProtkbId": "Q0VKZ0_ALCBS",
+  "entryAudit": {
+    "firstPublicDate": "2006-09-05",
+    "lastAnnotationUpdateDate": "2026-11-04",
+    "lastSequenceUpdateDate": "2006-09-05",
+    "entryVersion": 109,
+    "sequenceVersion": 1
+  },
+  "annotationScore": 1.0,
+  "organism": {
+    "scientificName": "Alcanivorax borkumensis (strain ATCC 700651 / DSM 11573 / NCIMB 13689 / SK2)",
+    "taxonId": 393595,
+    "evidences": [
+      {
+        "evidenceCode": "ECO:0000313",
+        "source": "EMBL",
+        "id": "CAL18158.1"
+      },
+      {
+        "evidenceCode": "ECO:0000313",
+        "source": "Proteomes",
+        "id": "UP000008871"
+      }
+    ],
+    "lineage": [
+      "Bacteria",
+      "Pseudomonadati",
+      "Pseudomonadota",
+      "Gammaproteobacteria",
+      "Oceanospirillales",
+      "Alcanivoracaceae",
+      "Alcanivorax"
+    ]
+  },
+  "proteinExistence": "3: Inferred from homology",
+  "proteinDescription": {
+    "submissionNames": [
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "EMBL",
+              "id": "CAL18158.1"
+            }
+          ],
+          "value": "Alcohol dehydrogenase"
+        },
+        "ecNumbers": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "EMBL",
+                "id": "CAL18158.1"
+              }
+            ],
+            "value": "1.1.99.-"
+          }
+        ]
+      }
+    ]
+  },
+  "genes": [
+    {
+      "geneName": {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "EMBL",
+            "id": "CAL18158.1"
+          }
+        ],
+        "value": "alkJ"
+      },
+      "orderedLocusNames": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "EMBL",
+              "id": "CAL18158.1"
+            }
+          ],
+          "value": "ABO_2710"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "commentType": "COFACTOR",
+      "cofactors": [
+        {
+          "name": "FAD",
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000256",
+              "source": "ARBA",
+              "id": "ARBA00001974"
+            },
+            {
+              "evidenceCode": "ECO:0000256",
+              "source": "PIRSR",
+              "id": "PIRSR000137-2"
+            }
+          ],
+          "cofactorCrossReference": {
+            "database": "ChEBI",
+            "id": "CHEBI:57692"
+          }
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000256",
+              "source": "ARBA",
+              "id": "ARBA00010790"
+            },
+            {
+              "evidenceCode": "ECO:0000256",
+              "source": "RuleBase",
+              "id": "RU003968"
+            }
+          ],
+          "value": "Belongs to the GMC oxidoreductase family"
+        }
+      ],
+      "commentType": "SIMILARITY"
+    }
+  ],
+  "features": [
+    {
+      "type": "Domain",
+      "location": {
+        "start": {
+          "value": 79,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 102,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Glucose-methanol-choline oxidoreductase N-terminal",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000259",
+          "source": "PROSITE",
+          "id": "PS00623"
+        }
+      ]
+    },
+    {
+      "type": "Domain",
+      "location": {
+        "start": {
+          "value": 256,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 270,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Glucose-methanol-choline oxidoreductase N-terminal",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000259",
+          "source": "PROSITE",
+          "id": "PS00624"
+        }
+      ]
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 89,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 92,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:57692"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "PIRSR",
+          "id": "PIRSR000137-2"
+        }
+      ],
+      "ligand": {
+        "name": "FAD",
+        "id": "ChEBI:CHEBI:57692"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 219,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 219,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:57692"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "PIRSR",
+          "id": "PIRSR000137-2"
+        }
+      ],
+      "ligand": {
+        "name": "FAD",
+        "id": "ChEBI:CHEBI:57692"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "ARBA",
+          "id": "ARBA00022827"
+        },
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "PIRSR",
+          "id": "PIRSR000137-2"
+        }
+      ],
+      "id": "KW-0274",
+      "category": "Ligand",
+      "name": "FAD"
+    },
+    {
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "ARBA",
+          "id": "ARBA00022630"
+        },
+        {
+          "evidenceCode": "ECO:0000256",
+          "source": "RuleBase",
+          "id": "RU003968"
+        }
+      ],
+      "id": "KW-0285",
+      "category": "Ligand",
+      "name": "Flavoprotein"
+    },
+    {
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "EMBL",
+          "id": "CAL18158.1"
+        }
+      ],
+      "id": "KW-0560",
+      "category": "Molecular function",
+      "name": "Oxidoreductase"
+    },
+    {
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000008871"
+        }
+      ],
+      "id": "KW-1185",
+      "category": "Technical term",
+      "name": "Reference proteome"
+    }
+  ],
+  "references": [
+    {
+      "referenceNumber": 1,
+      "citation": {
+        "id": "16878126",
+        "citationType": "journal article",
+        "authors": [
+          "Schneiker S.",
+          "Martins dos Santos V.A.P.",
+          "Bartels D.",
+          "Bekel T.",
+          "Brecht M.",
+          "Buhrmester J.",
+          "Chernikova T.N.",
+          "Denaro R.",
+          "Ferrer M.",
+          "Gertler C.",
+          "Goesmann A.",
+          "Golyshina O.V.",
+          "Kaminski F.",
+          "Khachane A.N.",
+          "Lang S.",
+          "Linke B.",
+          "McHardy A.C.",
+          "Meyer F.",
+          "Nechitaylo T.",
+          "Puehler A.",
+          "Regenhardt D.",
+          "Rupp O.",
+          "Sabirova J.S.",
+          "Selbitschka W.",
+          "Yakimov M.M.",
+          "Timmis K.N.",
+          "Vorhoelter F.-J.",
+          "Weidner S.",
+          "Kaiser O.",
+          "Golyshin P.N."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "16878126"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/nbt1232"
+          }
+        ],
+        "title": "Genome sequence of the ubiquitous hydrocarbon-degrading marine bacterium Alcanivorax borkumensis.",
+        "publicationDate": "2006",
+        "journal": "Nat. Biotechnol.",
+        "firstPage": "997",
+        "lastPage": "1004",
+        "volume": "24"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+      ],
+      "referenceComments": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "Proteomes",
+              "id": "UP000008871"
+            }
+          ],
+          "value": "ATCC 700651 / DSM 11573 / NCIMB 13689 / SK2",
+          "type": "STRAIN"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "EMBL",
+          "id": "CAL18158.1"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000008871"
+        }
+      ]
+    }
+  ],
+  "uniProtKBCrossReferences": [
+    {
+      "database": "EMBL",
+      "id": "AM286690",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "CAL18158.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "Genomic_DNA"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "WP_011589981.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NC_008260.1"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "Q0VKZ0",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "STRING",
+      "id": "393595.ABO_2710",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "KEGG",
+      "id": "abo:ABO_2710",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "eggNOG",
+      "id": "COG2303",
+      "properties": [
+        {
+          "key": "ToxonomicScope",
+          "value": "Bacteria"
+        }
+      ]
+    },
+    {
+      "database": "HOGENOM",
+      "id": "CLU_002865_7_1_6",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OMA",
+      "id": "AACTCRM",
+      "properties": [
+        {
+          "key": "Fingerprint",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OrthoDB",
+      "id": "9785276at2",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Proteomes",
+      "id": "UP000008871",
+      "properties": [
+        {
+          "key": "Component",
+          "value": "Chromosome"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0016020",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:membrane"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:TreeGrafter"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0008812",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:choline dehydrogenase activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:TreeGrafter"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0050660",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:flavin adenine dinucleotide binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:InterPro"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "3.50.50.60",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "FAD/NAD(P)-binding domain"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "3.30.560.10",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Glucose Oxidase, domain 3"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR036188",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "FAD/NAD-bd_sf"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR012132",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GMC_OxRdtase"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR000172",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GMC_OxRdtase_N"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR007867",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GMC_OxRtase_C"
+        }
+      ]
+    },
+    {
+      "database": "NCBIfam",
+      "id": "NF002550",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PRK02106.1"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR11552:SF147",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "CHOLINE DEHYDROGENASE, MITOCHONDRIAL"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR11552",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GLUCOSE-METHANOL-CHOLINE GMC OXIDOREDUCTASE"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF05199",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GMC_oxred_C"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF00732",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GMC_oxred_N"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PIRSF",
+      "id": "PIRSF000137",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Alcohol_oxidase"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SUPFAM",
+      "id": "SSF54373",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "FAD-linked reductases, C-terminal domain"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SUPFAM",
+      "id": "SSF51905",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "FAD/NAD(P)-binding domain"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS00623",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GMC_OXRED_1"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS00624",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GMC_OXRED_2"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "sequence": {
+    "value": "MYDYIIVGAGSAGCVLANRLSADTSKRVALIEAGPRDKNPLIHMPIGIALLANNRKLNWALETEPQEHLKGRQLFWPRGKTLGGSSSINAMVYIRGHKADYDHWGQVAGNNNLWGWDRALTLFRRVEDNQRLGADPYHGKDGELTVSELKSINPLSRDFVRAAPHVDLPVNTDFNGKSQDGLGLYQVTQKNGQRWSSAQAFLRAAESRSNLDVLTDARVTRVAMEGKRAVGVTLKQGSEYRQLRLNAGGEVILSGGAVNSPQLLLLSGIGDSKELAKHGIPLVHHLPEVGQNLADHLDITIMHTANSRLPIGVAPSFLFRGVSALFSYIFARRGFLTSNVAESGGFVKSDPSSERPNVQFHFLPTYLKDHGRKVMAGYGYTLHICDLLPKSRGFIGLQSPDPLANPLIQPNYLSDPEDIKTMISAIKFGRRILGAPTMALHSKREVMPGESVSTDAQLADFIRENAETIYHPVGTCRMGADPDSVVDPELKVRGVEGLRVVDASIMPSLVAGNTNAPTMMIAENAADILLGKVQV",
+    "length": 535,
+    "molWeight": 58299,
+    "crc64": "C6CC6D07C951439F",
+    "md5": "05039BDA76B7647A265BC71AAAB6F8A3"
+  },
+  "extraAttributes": {
+    "countByCommentType": {
+      "COFACTOR": 1,
+      "SIMILARITY": 1
+    },
+    "countByFeatureType": {
+      "Domain": 2,
+      "Binding site": 2
+    },
+    "uniParcId": "UPI0000DB38D8"
+  }
+}
