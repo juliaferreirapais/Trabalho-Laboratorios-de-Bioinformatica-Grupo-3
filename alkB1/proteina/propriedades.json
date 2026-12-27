@@ -1,0 +1,31 @@
+{
+  "protein_id": "CAL18155.1",
+  "comprimento_aa": 404,
+  "massa_molecular_Da": 46473.93,
+  "ponto_isoeletrico": 6.44,
+  "indice_instabilidade": 45.13,
+  "GRAVY": -0.1,
+  "aromaticidade": 0.131,
+  "composicao_aa": {
+    "A": 23,
+    "C": 1,
+    "D": 17,
+    "E": 22,
+    "F": 20,
+    "G": 28,
+    "H": 19,
+    "I": 23,
+    "K": 15,
+    "L": 48,
+    "M": 13,
+    "N": 13,
+    "P": 25,
+    "Q": 13,
+    "R": 19,
+    "S": 28,
+    "T": 19,
+    "V": 25,
+    "W": 15,
+    "Y": 18
+  }
+}
